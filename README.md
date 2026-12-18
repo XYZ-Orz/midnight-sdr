@@ -1,19 +1,60 @@
 # Midnight SDR
 
-Midnight SDR is an SDR receiver program for Windows 11 (64-bit), by Now On The Radio DX (Komatsubara).
+A free SDR receiver program for Windows 11 (64-bit), by Now On The Radio DX.
 
-Supported receivers: PERSEUS, Airspy HF+ Discovery, RTL-SDR / SoapySDR devices.
-Modes: AM / SAM / LSB / USB / CW / NFM / WFM / DRM (station name and data display; DRM audio needs a user-supplied DLL, see the manual).
-Decoders: FT8, NAVTEX (including Japanese), WEFAX, SSTV, AIS, Shortwave Radiogram (auto reception), HFDL.
+![Main screen](screenshot_main.jpg)
+
+## Receivers
+
+- Microtelecom PERSEUS (direct connection)
+- Airspy HF+ Discovery (direct connection)
+- Other receivers via SoapySDR (including RTL-SDR dongles)
+
+## Modes and decoders
+
+AM / SAM / LSB / USB / CW / NFM / WFM / DRM, with built-in decoders for FT8, NAVTEX (including Japanese NAVTEX on 424 kHz), WEFAX, SSTV, AIS with a world map, Shortwave Radiogram auto-receive, and HFDL. LRPT (Meteor weather satellites) is in stage 1: one click tunes to 137.900 MHz and starts IQ recording.
+
+![LRPT decoder (stage 1)](screenshot_lrpt.jpg)
+
+## Features
+
+- "NOW ON" station lists: stations on the air right now, sorted by distance from you
+- Station lists from EiBi / AOKI / HFCC, a built-in Japanese FM list, and your own editable USER lists
+- Automatic SINPO measurement
+- "SWL Stamp Rally": a collection game over 1,642 longwave / mediumwave / shortwave / FM targets
+- Everything is remembered: frequency, window position and size, and all settings
+- Recordings are saved in a visible "recording" folder inside the program folder
+- Illustrated manual built into the program
+- Built-in update check: new versions can be applied from inside the program
+
+## First, switch the language
+
+The program starts in Japanese. Open the Settings panel (the icon at the top left of the main window), find the row labeled "言語 / Language", and select your language. Six languages are available: Japanese, English, Simplified Chinese, Traditional Chinese, Korean and Russian. The manual is multilingual too.
 
 ## Download
 
-Please download the latest version from the Releases page:
-https://github.com/XYZ-Orz/midnight-sdr/releases
+The full package is in the **v0.7.4 release**:
+https://github.com/XYZ-Orz/midnight-sdr/releases/tag/v0.7.4
 
-- MidnightSDR_v074_Windows.zip - main program only
-- MidnightSDR_v074_with_VIGIL_tools_Windows.zip - with VIGIL tools (MP3 Editor / Video Editor / Transcribe)
+- `MidnightSDR_v074_Windows.zip` — main package
+- `MidnightSDR_v074_with_VIGIL_tools_Windows.zip` — with the VIGIL tools
 
-From v0.7.4, the program can check for updates automatically (at startup and every 12 hours) and update itself with one click.
+Extract the ZIP and start `MidnightSDR.exe`. No installation is needed. After that, updates arrive through the built-in updater (current version: v0.7.18).
+
+## About DRM audio
+
+For license reasons, the AAC decoder DLL is not included. If you want DRM audio, please download `libfdk-aac-2.dll` yourself and place it in the `app` folder of Midnight SDR. DRM station names and text messages work without it.
+
+## Feedback
+
+Reception reports and feedback are very welcome via GitHub Issues or the "Now on the Radio - DX FORUM".
 
 Free software, no warranty. Not an official product of any receiver manufacturer.
+
+---
+
+# Midnight SDR（日本語）
+
+Windows 11（64ビット）用の、無料のSDR受信ソフトです。PERSEUS／Airspy HF+ Discovery に直接接続でき、その他の受信機は SoapySDR 経由で使えます。AM／SAM／LSB／USB／CW／NFM／WFM／DRM 対応で、FT8・NAVTEX（424kHz和文含む）・WEFAX・SSTV・AIS・Radiogram・HFDL のデコーダーを内蔵しています。
+
+フル版は v0.7.4 のリリースページにあります。その後の更新は、ソフト内の自動更新でそのまま届きます。
