@@ -33,13 +33,13 @@ The program starts in Japanese. Open the Settings panel (the icon at the top lef
 
 ## Download
 
-The full package is in the **v0.7.4 release**:
-https://github.com/XYZ-Orz/midnight-sdr/releases/tag/v0.7.4
+The full package is in the **v0.7.18 release**:
+https://github.com/XYZ-Orz/midnight-sdr/releases/tag/v0.7.18
 
-- `MidnightSDR_v074_Windows.zip` — main package
-- `MidnightSDR_v074_with_VIGIL_tools_Windows.zip` — with the VIGIL tools
+- `MidnightSDR_v0718_Windows.zip` — main package
+- `MidnightSDR_v0718_with_VIGIL_tools_Windows.zip` — with the VIGIL tools
 
-Extract the ZIP and start `MidnightSDR.exe`. No installation is needed. After that, updates arrive through the built-in updater (current version: v0.7.18).
+Extract the ZIP and start `MidnightSDR.exe`. No installation is needed. After that, updates arrive through the built-in updater.
 
 ## About DRM audio
 
@@ -51,10 +51,28 @@ Reception reports and feedback are very welcome via GitHub Issues or the "Now on
 
 Free software, no warranty. Not an official product of any receiver manufacturer.
 
+## Credits
+
+Midnight SDR is built with the work of many projects. Thank you to all of them.
+
+- Airspy HF+ support: libairspyhf (Airspy)
+- PERSEUS support: perseus-sdr library
+- SoapySDR (Pothosware) and librtlsdr (GPL) for other receivers
+- Python, PySide6 / Qt, NumPy
+- The VIGIL tools use LAME (LGPL), FFmpeg (LGPL build) and whisper.cpp / Whisper (MIT)
+
+Full license texts are included in the `licenses` folder of the package.
+
+---
+
+## Note for users outside Japan
+
+The bundled FM station list covers Japanese stations only. If you are outside Japan, you can delete `app/fm_list.csv` (the FM list will simply be empty), or replace it with your own CSV list in the same format. You can also register your own lists in the USER list.
+
 ---
 
 # Midnight SDR（日本語）
 
 Windows 11（64ビット）用の、無料のSDR受信ソフトです。PERSEUS／Airspy HF+ Discovery に直接接続でき、その他の受信機は SoapySDR 経由で使えます。AM／SAM／LSB／USB／CW／NFM／WFM／DRM 対応で、FT8・NAVTEX（424kHz和文含む）・WEFAX・SSTV・AIS・Radiogram・HFDL のデコーダーを内蔵しています。
 
-フル版は v0.7.4 のリリースページにあります。その後の更新は、ソフト内の自動更新でそのまま届きます。
+フル版は v0.7.18 のリリースページにあります。その後の更新は、ソフト内の自動更新でそのまま届きます。
