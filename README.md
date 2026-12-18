@@ -14,7 +14,7 @@ A free SDR receiver program for Windows 11 (64-bit), by Now On The Radio DX.
 
 AM / SAM / LSB / USB / CW / NFM / WFM / DRM, with built-in decoders for FT8, NAVTEX (including Japanese NAVTEX on 424 kHz), WEFAX, SSTV, AIS with a world map, Shortwave Radiogram auto-receive, and HFDL. LRPT (Meteor weather satellites) is in stage 1: one click tunes to 137.900 MHz and starts IQ recording.
 
-![LRPT decoder (stage 1)](screenshot_lrpt.jpg)
+![FULL wideband display](screenshot_lrpt.jpg)
 
 ## Features
 
