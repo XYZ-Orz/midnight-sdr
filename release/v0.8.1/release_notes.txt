@@ -1,0 +1,8 @@
+Midnight SDR v0.8.1
+
+(1) Updates now automatically keep a backup of the previous version. If an update ever causes a problem, the "⏪ 前の版に戻す" (Back to previous version) button in the settings panel on the left takes you back one version. When a backup is available, its version number is shown under the button. Your reception records and settings are kept as they are.
+
+For new users: the full packages are on Google Drive:
+Standard: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing
+With VIGIL tools: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing
+This release contains the update-only ZIP and update.json for the in-app updater.

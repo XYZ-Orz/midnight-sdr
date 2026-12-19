@@ -1,0 +1,10 @@
+{
+  "version": "0.8.1",
+  "from": "0.6.70",
+  "zip": "MidnightSDR_update_v081_from_v0670.zip",
+  "url": "https://github.com/XYZ-Orz/midnight-sdr/releases/latest/download/MidnightSDR_update_v081_from_v0670.zip",
+  "sha256": "7193dcef223a30d0346d8963000672e76a83dc8aacf77a792410f1d024cf97fe",
+  "size": 1200404,
+  "notes": "(1) 更新のときに、自動で1つ前の版の控えを取るようになりました。もし更新で問題が起きても、左側の設定パネルにある「⏪ 前の版に戻す」ボタンで、1つ前の版へ戻せます。戻せる版があるときは、ボタンの下に版番号が出ます。受信記録や設定はそのまま残ります。【初めての方へ】フル版は Google ドライブにあります。本体のみ版: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing ／ VIGIL同梱版: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing このファイルは更新専用です。",
+  "mandatory": false
+}
