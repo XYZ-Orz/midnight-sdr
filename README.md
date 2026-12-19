@@ -21,7 +21,8 @@ AM / SAM / LSB / USB / CW / NFM / WFM / DRM, with built-in decoders for FT8, NAV
 - "NOW ON" station lists: stations on the air right now, sorted by distance from you
 - Station lists from EiBi / AOKI / HFCC, a built-in Japanese FM list, and your own editable USER lists
 - Automatic SINPO measurement
-- "SWL Stamp Rally": a collection game over 1,642 longwave / mediumwave / shortwave / FM targets
+- Three listening events: the "SWL Stamp Rally" (1,642 longwave / mediumwave / shortwave / FM targets), "SOS - Save Our Signals" for the 33 Morse stations still on the air, and "AIR MAIL - Letters from the Sky" for the 131 HFDL frequencies
+- A big HFDL map window with aircraft positions, plus full HFDL decoding
 - Everything is remembered: frequency, window position and size, and all settings
 - Recordings are saved in a visible "recording" folder inside the program folder
 - Illustrated manual built into the program
@@ -33,11 +34,12 @@ The program starts in Japanese. Open the Settings panel (the icon at the top lef
 
 ## Download
 
-The full package is in the **v0.7.18 release**:
-https://github.com/XYZ-Orz/midnight-sdr/releases/tag/v0.7.18
+The full package (v0.8.0) is on Google Drive:
 
-- `MidnightSDR_v0718_Windows.zip` — main package
-- `MidnightSDR_v0718_with_VIGIL_tools_Windows.zip` — with the VIGIL tools
+- `MidnightSDR_v080_Windows.zip` — main package
+  https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing
+- `MidnightSDR_v080_with_VIGIL_tools_Windows.zip` — with the VIGIL tools
+  https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing
 
 Extract the ZIP and start `MidnightSDR.exe`. No installation is needed. After that, updates arrive through the built-in updater.
 
@@ -75,4 +77,4 @@ The bundled FM station list covers Japanese stations only. If you are outside Ja
 
 Windows 11（64ビット）用の、無料のSDR受信ソフトです。PERSEUS／Airspy HF+ Discovery に直接接続でき、その他の受信機は SoapySDR 経由で使えます。AM／SAM／LSB／USB／CW／NFM／WFM／DRM 対応で、FT8・NAVTEX（424kHz和文含む）・WEFAX・SSTV・AIS・Radiogram・HFDL のデコーダーを内蔵しています。
 
-フル版は v0.7.18 のリリースページにあります。その後の更新は、ソフト内の自動更新でそのまま届きます。
+フル版（v0.8.0）は Google ドライブにあります。本体のみ版: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing ／ VIGIL同梱版: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing その後の更新は、ソフト内の自動更新でそのまま届きます。
