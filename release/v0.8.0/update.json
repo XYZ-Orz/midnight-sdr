@@ -1,0 +1,10 @@
+{
+  "version": "0.8.0",
+  "from": "0.6.70",
+  "zip": "MidnightSDR_update_v080_from_v0670.zip",
+  "url": "https://github.com/XYZ-Orz/midnight-sdr/releases/latest/download/MidnightSDR_update_v080_from_v0670.zip",
+  "sha256": "6b810376217a55ff1214ee3418ee43904ed6b77fcb4a05ac3d0ab6d8beca7308",
+  "size": 1196733,
+  "notes": "(1) HFDLの受信を大幅に改善しました。データ部まで完全に復号できるようになり、航空機のログオンや位置報告も表示されます。(2) HFDLに「大きな地図」の窓を追加しました。太平洋中心の大きな地図に航空機の位置と便名が表示され、右側に航空機の一覧と受信データ、下には地上局ごとの周波数ボタン（受信中は緑）が並びます。(3) HFDLイベント「AIR MAIL ― お空からの手紙」を追加しました。地上局16局の全131波が対象で、その周波数でCRC確認済みのフレームを受信するとクリアになります。20波ごとのトロフィーと、QR署名入りの進捗カードがあります。(4) CWイベントの窓で、英語など日本語以外の言語でも局名や記録が英語で表示されるようにしました。また、窓を上下に縮めたときに局ボタンの文字が切れる問題を直しました。(5) ご褒美マスコットの表示時間を約7秒から5秒にしました。【初めての方へ】フル版はこの v0.8.0 のリリースにあります: https://github.com/XYZ-Orz/midnight-sdr/releases/tag/v0.8.0 （MidnightSDR_v080_Windows.zip／VIGIL同梱版）。このファイルは更新専用です。",
+  "mandatory": false
+}

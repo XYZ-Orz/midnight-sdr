@@ -1,0 +1,16 @@
+Midnight SDR v0.8.0
+
+(1) HFDL reception is greatly improved. The data part is now fully decoded, including aircraft log-ons and position reports.
+
+(2) New: a big HFDL map window. A large Pacific-centered map shows aircraft positions with flight IDs, an aircraft list and the received data on the right, and one frequency button per ground-station frequency at the bottom (the frequency in use is shown in green).
+
+(3) New event: "AIR MAIL - Letters from the Sky" (HFDL). All 131 frequencies of the 16 ground stations are the targets. A frequency is cleared when a CRC-checked frame from that ground station is received on it. Trophies are awarded every 20 frequencies, and there is a QR-signed progress card.
+
+(4) The CW event window now shows station names and records in English when a language other than Japanese is selected. Also fixed the station buttons' text being clipped when the window is made shorter.
+
+(5) The reward mascot now stays for about 5 seconds (was about 7).
+
+For new users: the full packages are in this v0.8.0 release:
+https://github.com/XYZ-Orz/midnight-sdr/releases/tag/v0.8.0
+(MidnightSDR_v080_Windows.zip / MidnightSDR_v080_with_VIGIL_tools_Windows.zip)
+This release also contains the update-only ZIP and update.json for the in-app updater.
