@@ -1,0 +1,10 @@
+{
+  "version": "0.8.3",
+  "from": "0.6.70",
+  "zip": "MidnightSDR_update_v083_from_v0670.zip",
+  "url": "https://github.com/XYZ-Orz/midnight-sdr/releases/latest/download/MidnightSDR_update_v083_from_v0670.zip",
+  "sha256": "bf44223465197aea5f5ab47eaab46b5b9e47dc965f5ce0f73809404b92378cce",
+  "size": 1415542,
+  "notes": "(1) 受信機プルダウンの一番下に「🔧 RTL-SDRドライバーを入れる…」を追加しました。選ぶと小窓が開き、ドングルの接続とドライバーの状態が分かり、その場でドライバー（WinUSB）を入れられます。Zadigを別に探してダウンロードする必要はありません（更新で受け取った場合は、初回だけ公式サイトから自動でダウンロードします）。(2) ドライバー導入済みのドングルは、機種名の項目としてプルダウンに自動で表示され、そのまま選んで受信を始められます（RTL-SDR Blog V4／V4Lは機種名で表示されます）。(3) NOW ONと詳細/周波数の表示文字を、全体に太字にしました。(4) RTL-SDR Blog V4とV4Lは同梱のドライバー部品で対応していますが、実機での確認はまだです。【初めての方へ】フル版は Google ドライブにあります。本体のみ版: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing ／ VIGIL同梱版: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing このファイルは更新専用です。",
+  "mandatory": false
+}
