@@ -1,0 +1,18 @@
+Midnight SDR v0.7.20
+
+(1) New: CW decoder. Choose "CW" in the decoder tab and Morse code is decoded to text automatically. Speed and pitch are tracked automatically, and callsigns are picked up for you.
+
+(2) New: Commercial CW station list. A button on the CW screen opens a list of stations still operating in Morse today (KPH, Shanghai XSG, the Japanese fisheries radio network, and more) in your selected language.
+
+(3) New event: "SOS — Save Our Signals", a CW stamp rally. When the decoder confirms the ID of one of the 33 target stations on its frequency, that station is cleared. You get a navy-and-gold progress card, and a trophy every 5 stations. Open it with the "CW EVENT" button.
+
+(4) New: "All Events" window. See the progress of every event at a glance, and back up your records to a ZIP file you can keep on a USB memory stick. If you change PCs, restore the backup and continue where you left off.
+
+(5) New: event buttons can be hidden. In the "Basic Settings" group of the left settings panel, uncheck "Show Event Buttons" to hide the three event buttons together.
+
+(6) Full decoding of the HFDL data part is planned for the next version.
+
+For new users: the full packages are in the v0.7.18 release:
+https://github.com/XYZ-Orz/midnight-sdr/releases/tag/v0.7.18
+(MidnightSDR_v0718_Windows.zip / MidnightSDR_v0718_with_VIGIL_tools_Windows.zip)
+This release contains the update-only ZIP and update.json for the in-app updater.

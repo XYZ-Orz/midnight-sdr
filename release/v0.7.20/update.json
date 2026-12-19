@@ -1,0 +1,10 @@
+{
+  "version": "0.7.20",
+  "from": "0.6.70",
+  "zip": "MidnightSDR_update_v0720_from_v0670.zip",
+  "url": "https://github.com/XYZ-Orz/midnight-sdr/releases/latest/download/MidnightSDR_update_v0720_from_v0670.zip",
+  "sha256": "bee221f0663dd776f19cfb6dc08f2fa378658564551fed72158d48aea6bfbf77",
+  "size": 1178641,
+  "notes": "(1) CWデコーダーを追加しました。デコーダーの種類から「CW」を選ぶと、モールス信号を自動で文字にします。速度とピッチは自動調整で、コールサインも自動で拾います。(2) 業務CW局リストを追加しました。CW画面のボタンから、今もモールスで運用している業務局（KPH、上海XSG、日本の漁業無線など）の一覧を、選んだ言語で開けます。(3) CWイベント「SOS — Save Our Signals」を追加しました。対象33局のモールスをデコーダーが確認するとクリアになり、紺と金の進捗カードや、5局ごとのトロフィーがもらえます。画面の「CW EVENT」ボタンから開きます。(4) 「全イベント」の窓を追加しました。全イベントの進み具合がひと目で分かり、記録をZIPにバックアップしてUSBメモリーなどへ保存できます。PCを買い替えたときも、バックアップから記録を戻せます。(5) イベントボタンの表示ON/OFFを追加しました（左側の設定パネル「基本設定」内）。イベントが不要な方は、3つのボタンをまとめて隠せます。(6) HFDLのデータ部の完全復号は、次の版で対応予定です。【初めての方へ】フル版は v0.7.18 のリリースにあります: https://github.com/XYZ-Orz/midnight-sdr/releases/tag/v0.7.18 （MidnightSDR_v0718_Windows.zip／VIGIL同梱版）。このファイルは更新専用です。",
+  "mandatory": false
+}
