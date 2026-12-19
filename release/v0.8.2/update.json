@@ -1,0 +1,10 @@
+{
+  "version": "0.8.2",
+  "from": "0.6.70",
+  "zip": "MidnightSDR_update_v082_from_v0670.zip",
+  "url": "https://github.com/XYZ-Orz/midnight-sdr/releases/latest/download/MidnightSDR_update_v082_from_v0670.zip",
+  "sha256": "4c412816c88f3a8a70c9e33ee4a6c90478c5dbcf3efcd3286cf38918d9cafe74",
+  "size": 1201866,
+  "notes": "(1) メイン画面に、HFDLイベント「AIR MAIL」のボタンを追加しました（CW EVENTの右隣）。(2) CW EVENTとAIR MAILのボタンの色をボルドー（ワイン色）と金に変え、文字も少し大きくしました。(3) CW EVENTとAIR MAILの画面は、ボタンをもう一度押すと閉じられるようになりました。(4) 窓を狭くしたときにイベントボタンが重なってしまう問題を直しました。かなり狭くしたときだけ、イベントボタンが専用の段に並びます。【初めての方へ】フル版は Google ドライブにあります。本体のみ版: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing ／ VIGIL同梱版: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing このファイルは更新専用です。",
+  "mandatory": false
+}
