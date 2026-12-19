@@ -1,0 +1,10 @@
+{
+  "version": "0.8.4",
+  "from": "0.6.70",
+  "zip": "MidnightSDR_update_v084_from_v0670.zip",
+  "url": "https://github.com/XYZ-Orz/midnight-sdr/releases/latest/download/MidnightSDR_update_v084_from_v0670.zip",
+  "sha256": "b16a84466652c9552762f186dcbb697637fb0186e26dac43a7f0e33b8678c719",
+  "size": 1555275,
+  "notes": "(1) 画質設定の「超高画質」と「最高画質」を細かくしました。超高画質はFFT 65536点、最高画質はFFT 131072点になりました。詳細波形窓で、近い周波数の信号がより分けて見えるようになります。そのぶんパソコンの負担は増えますので、重いときは画質を下げてください。【初めての方へ】フル版は Google ドライブにあります。本体のみ版: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing ／ VIGIL同梱版: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing このファイルは更新専用です。",
+  "mandatory": false
+}
