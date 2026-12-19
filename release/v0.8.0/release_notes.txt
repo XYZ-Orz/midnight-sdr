@@ -10,7 +10,7 @@ Midnight SDR v0.8.0
 
 (5) The reward mascot now stays for about 5 seconds (was about 7).
 
-For new users: the full packages are in this v0.8.0 release:
-https://github.com/XYZ-Orz/midnight-sdr/releases/tag/v0.8.0
-(MidnightSDR_v080_Windows.zip / MidnightSDR_v080_with_VIGIL_tools_Windows.zip)
-This release also contains the update-only ZIP and update.json for the in-app updater.
+For new users: the full packages are on Google Drive:
+Standard: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing
+With VIGIL tools: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing
+This release contains the update-only ZIP and update.json for the in-app updater.
