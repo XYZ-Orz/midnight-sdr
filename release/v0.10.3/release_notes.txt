@@ -1,0 +1,10 @@
+Midnight SDR v0.10.3
+
+(1) 放送予定カレンダーを改良しました。左端にドロップダウンで開く形にし、幅は右端をドラッグして変えられます（次回もその幅で開きます）。表示は周波数・局名・時間（UTC）の3列（NOW ON Lists と同じ形式）にし、登録画面の繰り返し選択は押せるボタン式に変えました。CWイベント15件が最初から登録済みで、カレンダー登録用のリスト（CW／SWL、6言語分）も同梱しました。
+(2) EiBi・AOKIリストの自動更新を入れました。両方とも1日に1度は自動で取り直し、自分で作成したリストも新しいデータに合わせて引き直します。NOW ON Lists の設定・編集画面には、手動の「リスト更新」ボタンも追加しました。
+(3) CWモードにボタンで切り替えたら、BWが自動で500Hzになるようにしました。
+
+
+このページのファイルは「更新専用」です。フル版は Google ドライブにあります。
+・本体のみ版: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing
+・VIGIL同梱版: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing
