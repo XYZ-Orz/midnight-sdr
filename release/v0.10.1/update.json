@@ -1,0 +1,10 @@
+{
+  "from": "0.6.70",
+  "mandatory": false,
+  "notes": "(1) 「NOW ON」の周波数リストで、今放送中のもの（緑色）が上に、それ以外が下に表示されるようになりました。 フル版は Google ドライブにあります。本体のみ版: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing ／ VIGIL同梱版: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing このファイルは更新専用です。",
+  "sha256": "587f5b95e2df6973c2fa45913b77f8a9777b2d0e937d4128e804ee3dc9975d15",
+  "size": 2158430,
+  "url": "https://github.com/XYZ-Orz/midnight-sdr/releases/latest/download/MidnightSDR_update_v0101_from_v0670.zip",
+  "version": "0.10.1",
+  "zip": "MidnightSDR_update_v0101_from_v0670.zip"
+}
