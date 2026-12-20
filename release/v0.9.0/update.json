@@ -1,0 +1,10 @@
+{
+  "from": "0.6.70",
+  "mandatory": false,
+  "notes": "(1) DUAL受信を追加しました。受信機1台で、同じ帯域内の2局を左と右で同時に聴き比べできます。詳細窓がB局用に切り替わり、B局の音量はメインと別に変えられます。(2) パラレル受信を追加しました。2台目の受信機を別窓で同時に受信でき、メインで聞きながら別の周波数を探せます。(3) HFDLの大きな地図に「3D地球儀」表示を追加しました。(4) PERSEUSで2MHz受信したときの音の途切れを大幅に減らしました。(5) SINPO自動測定の判定を調整し、測定方法も見直しました。(6) 設定や記録をまるごとバックアップ／復元できるようにしました。(7) イベントのカードの保存先を cards フォルダーに統一しました。(8) サンプルレートやSPANが勝手に変わる問題、校正・測定窓の高さが戻る問題を直しました。ほか、周波数表の文字拡大やHFDLデコードの軽量化など、多数の改善を含みます。フル版は Google ドライブにあります。本体のみ版: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing ／ VIGIL同梱版: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing このファイルは更新専用です。",
+  "sha256": "339e98817eb451991b4420d260e6170aeab0bf465eaedccb22c77215665d995a",
+  "size": 2110484,
+  "url": "https://github.com/XYZ-Orz/midnight-sdr/releases/latest/download/MidnightSDR_update_v090_from_v0670.zip",
+  "version": "0.9.0",
+  "zip": "MidnightSDR_update_v090_from_v0670.zip"
+}
