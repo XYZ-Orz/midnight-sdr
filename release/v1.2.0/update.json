@@ -1,0 +1,10 @@
+{
+  "from": "0.6.70",
+  "mandatory": false,
+  "notes": "(1) ノイズカット「Floor Noise Eraser（FNE - System）」を追加しました。受信中の帯域と音声の2段がけで、フロアノイズをほぼカットできます（初期OFF、Auto付き）。右側の「ノイズカット」タブで操作し、詳細画面のスペクトルには青線（フロア）と黄線（カット境界）が出ます。詳細画面の「FNE」ボタンでも入り切りできます。 (2) 音量そろえを追加しました。強い局と弱い局の音量差をそろえます（初期OFF）。「ノイズカット」タブの中にあり、強さはスライダーで調整できます。 (3) イベント（AIR MAIL／Dream Wave／Weather Chart／CW）を、Decoder Drop-Down Menu の中のページにまとめました。クリア記録は折りたたみ表示で、見たいときに開けます。 (4) 矢印キーの上下の移動幅を、プルダウンで選べるようにしました（0.001／0.01／0.1／1.0／5.0 kHz）。左右は従来どおり左右STEPボタンで動きます。 (5) FNEの手動調整の幅を広げ、-119dBより下の表示も正しく出るようにしました。 (6) 窓を左右に縮めたときに、下のタブの中のボタンが重なってしまう問題を直しました。入りきらない分はスクロールで届きます。 (7) 「フロア／カット境界」の表示が、画面の言語に合わせて切り替わるようにしました。 フル版は Google ドライブにあります。本体のみ版: https://drive.google.com/file/d/1qGpntfG_qmzvQlwjlDjvXwVOuDSL6--_/view?usp=sharing ／ VIGIL同梱版: https://drive.google.com/file/d/1NX03XV9B64heWbrPWspV5zGfBaoHIeD4/view?usp=sharing このファイルは更新専用です。",
+  "sha256": "ea822e8cc353c893ab97e7a3f0b698d6847dd3e450e2ffeefaf49377e0f39d9e",
+  "size": 3727921,
+  "url": "https://github.com/XYZ-Orz/midnight-sdr/releases/latest/download/MidnightSDR_update_v120_from_v0670.zip",
+  "version": "1.2.0",
+  "zip": "MidnightSDR_update_v120_from_v0670.zip"
+}
