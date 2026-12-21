@@ -1,0 +1,11 @@
+Midnight SDR v1.1.0
+
+(1) WEFAXイベント「Weather Chart」を追加しました。世界26局・95波が対象で、開始の合図を捉えて天気図が300行以上描けたらクリアになります。クリアすると表彰カードが作れます。
+(2) FT8／HFDL／WEFAXの大きな表示を、別窓からメイン画面と一体のドロップダウンに変えました。ボタン1つで画面いっぱいに広がり、もう一度押すと戻ります。
+(3) 「Decoder Drop-Down Menu ▼」ボタンを追加しました。デコーダーとイベントを、2〜3列の大きなメニューから選べます。
+(4) 大きな表示の中の操作パネルも、上から下りてくるドロップダウンに統一しました。その場所だけで操作が全部できます。
+(5) AIR MAILのイベント窓で周波数を押すと、HFDLのデコードが自動で始まるようにしました。
+(6) デコーダーの状態表示が、選んだ表示言語に追随しない不具合を直しました。
+(7) DRMイベント「Dream Wave」の対象に2波を追加しました（全53波）。
+
+フル版は Google ドライブにあります。本体のみ版: https://drive.google.com/file/d/1qGpntfG_qmzvQlwjlDjvXwVOuDSL6--_/view?usp=sharing ／ VIGIL同梱版: https://drive.google.com/file/d/1NX03XV9B64heWbrPWspV5zGfBaoHIeD4/view?usp=sharing このファイルは更新専用です。
