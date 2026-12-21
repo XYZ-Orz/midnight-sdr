@@ -1,8 +1,7 @@
 Midnight SDR v0.10.2
 
-(1) 「Calendar」ボタンを追加しました。放送予定を登録しておくと（毎日／曜日指定／特定の日、時刻はUTC）、当日・6時間前・1時間前と青色が濃くなり、放送中は赤色で知らせます。ボタン自体の色も一番近い予定に合わせて変わります。
+(1) Added the "Calendar" button. Register broadcast schedules (daily / by weekday / on a specific day, times in UTC), and the blue color deepens on the day, 6 hours before, and 1 hour before; during the broadcast it turns red. The button's own color also changes to match the nearest schedule.
 
-
-このページのファイルは「更新専用」です。フル版は Google ドライブにあります。
-・本体のみ版: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing
-・VIGIL同梱版: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing
+The files on this page are an update-only package. The full version is on Google Drive.
+- Main package only: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing
+- With VIGIL tools: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing

@@ -1,8 +1,8 @@
 Midnight SDR v0.8.4
 
-(1) 画質設定の「超高画質」と「最高画質」を細かくしました。超高画質はFFT 65536点、最高画質はFFT 131072点になりました。詳細波形窓で、近い周波数の信号がより分けて見えるようになります。そのぶんパソコンの負担は増えますので、重いときは画質を下げてください。
+(1) The picture quality settings "Ultra" and "Maximum" were refined. Ultra is now FFT 65536 points, and Maximum is FFT 131072 points. On the detail waveform window, signals close in frequency can be seen more separately. The load on the computer increases, so lower the quality if it feels heavy.
 
-【初めての方へ】
-このページのファイルは「更新専用」です。フル版は Google ドライブにあります。
-・本体のみ版: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing
-・VIGIL同梱版: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing
+[For new users]
+The files on this page are an update-only package. The full version is on Google Drive.
+- Main package only: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing
+- With VIGIL tools: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing

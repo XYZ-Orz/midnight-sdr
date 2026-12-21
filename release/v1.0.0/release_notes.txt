@@ -1,17 +1,16 @@
 Midnight SDR v1.0.0
 
-(1) DRMイベント「Dream Wave」を追加しました。短波のDRM放送（国際放送と中国のCNR、全51波）が対象で、DRMで受信して局名表示が取れたらクリアになります。音声デコード用のDLLが無くても、局名表示だけでクリアできます。クリアすると表彰カードが作れます。
-(2) CWデコーダーを全面的に作り直しました。弱い信号や、5WPMまでの遅い符号でも読み取りやすくし、CWのトーンは700Hzで聞こえるようになりました。「WPM」の指定（自動／固定）と、イベント対象局ごとに覚えた速度への自動切り替え、対象局へ合わせたときのデコード自動開始も入りました。
-(3) CWイベントに「中国軍用CW」を追加しました。周波数ごとにクリアを記録し（同じ周波数は1回だけ）、受信した日も残ります。周波数の枠（ボード）には自分の知っている周波数も登録できます。対象局のリストは周波数順に並べ替えました。
-(4) SINPO表示を見やすくしました。文字はデジタル風のフォント、数字は中白抜きの大きな数字で、色も分けてあります。あわせて、SINPOの「S」（信号の強さ）の評価を少しだけ甘くしました。
-(5) スペクトルの左側が沈んで見える問題と、FULL表示の見え方を直しました。
-(6) キーボードやボタンで直接入力した周波数の履歴（過去5件）を、波形画面の左端に半透明で表示するようにしました。押すとその周波数へ飛べます。表示するかどうかは設定パネルで切り替えられます。
-(7) 音量メーター（Audio Level）を、取っ手をクリックして右側へ引っ込めたり出したりできるようにしました。
-(8) 画面MP4の録画開始時に、「16:9で録る（YouTube用）」か「今のまま録る」かを選べるようにしました。16:9を選ぶと画面の比率を合わせてから録画し、終わると元の大きさに戻ります。
-(9) イベントのボタンを「🏆 Select」ボタン1個にまとめました。押すと大きな文字のメニューが出て、イベントごとに色分けされています。ラリーバーのボタンは、文字ではなく色でON/OFFが分かるようにしました。
-(10) CWモードへ切り替えたら、どの操作からでもBWが自動で500Hzになるようにしました（リストからの同調や、CWデコーダーの開始時も含みます）。
+(1) Added the DRM event "Dream Wave". It covers shortwave DRM broadcasts (international broadcasters and China's CNR, 51 frequencies). You clear a frequency when the station name is displayed in DRM mode. No DLL for audio decoding is needed; the station name display alone clears it. An award card can be made for each clear.
+(2) The CW decoder was rebuilt from scratch. Weak signals and slow code down to 5 WPM are easier to read, and the CW tone is now heard at 700 Hz. It also has a WPM setting (auto / fixed), automatic switching to the speed remembered for each event target station, and automatic decode start when you tune to a target station.
+(3) Added "Chinese Military CW" to the CW event. Clears are recorded per frequency (once per frequency), with the date of reception. You can also register frequencies you know on the board. The target station list is now sorted by frequency.
+(4) The SINPO display is easier to read: digital-style letters, large outlined numbers, and separate colors. The "S" (signal strength) rating was also made slightly more generous.
+(5) Fixed the left side of the spectrum dipping down, and how the FULL display looks.
+(6) The history of frequencies entered directly from the keyboard or buttons (last 5) is now shown semi-transparent at the left edge of the waveform screen. Click one to jump to that frequency. It can be turned on and off in the settings panel.
+(7) The Audio Level meter can now be slid away and back by clicking its handle.
+(8) When starting a screen MP4 recording, you can now choose "Record in 16:9 (for YouTube)" or "Record as is". With 16:9, the window is resized for the recording and restored afterwards.
+(9) The event buttons were gathered into one "Select" button. It opens a large-letter menu, color-coded per event. The rally bar button now shows ON/OFF by color instead of text.
+(10) Switching to CW mode now sets the BW to 500 Hz automatically, whichever way you switch (including tuning from a list and starting the CW decoder).
 
-
-このページのファイルは「更新専用」です。フル版は Google ドライブにあります。
-・本体のみ版: https://drive.google.com/file/d/1qGpntfG_qmzvQlwjlDjvXwVOuDSL6--_/view?usp=sharing
-・VIGIL同梱版: https://drive.google.com/file/d/1NX03XV9B64heWbrPWspV5zGfBaoHIeD4/view?usp=sharing
+The files on this page are an update-only package. The full version is on Google Drive.
+- Main package only: https://drive.google.com/file/d/1qGpntfG_qmzvQlwjlDjvXwVOuDSL6--_/view?usp=sharing
+- With VIGIL tools: https://drive.google.com/file/d/1NX03XV9B64heWbrPWspV5zGfBaoHIeD4/view?usp=sharing

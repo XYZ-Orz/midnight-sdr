@@ -1,11 +1,11 @@
 Midnight SDR v0.8.2
 
-(1) メイン画面に、HFDLイベント「AIR MAIL」のボタンを追加しました（CW EVENTの右隣）。HFDLの画面を開かなくても、ここからイベント画面へ行けます。
-(2) CW EVENTとAIR MAILのボタンの色を、ボルドー（ワイン色）と金の色合いに変えました。文字も少し大きくしました。
-(3) CW EVENTとAIR MAILの画面は、ボタンをもう一度押すと閉じられるようになりました（開いている間はボタンが押された状態になります）。
-(4) 窓を狭くしたときにイベントボタン4つが重なってしまう問題を直しました。かなり狭くしたときだけ、イベントボタンが専用の段に並びます。
+(1) Added a button for the HFDL event "AIR MAIL" to the main screen (next to CW EVENT). The event screen can be opened from here without opening the HFDL screen.
+(2) The colors of the CW EVENT and AIR MAIL buttons were changed to a bordeaux (wine) and gold tone. The text is a little larger too.
+(3) The CW EVENT and AIR MAIL screens can now be closed by pressing their button again (the button stays pressed while open).
+(4) Fixed the four event buttons overlapping when the window is made narrow. Only when it is very narrow do the event buttons line up in their own row.
 
-【初めての方へ】
-このページのファイルは「更新専用」です。フル版は Google ドライブにあります。
-・本体のみ版: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing
-・VIGIL同梱版: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing
+[For new users]
+The files on this page are an update-only package. The full version is on Google Drive.
+- Main package only: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing
+- With VIGIL tools: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing

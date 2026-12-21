@@ -1,11 +1,11 @@
 Midnight SDR v0.8.3
 
-(1) 受信機プルダウンの一番下に「🔧 RTL-SDRドライバーを入れる…」を追加しました。選ぶと小窓が開き、ドングルの接続とドライバーの状態が分かり、その場でドライバー（WinUSB）を入れられます。Zadigを別に探してダウンロードする必要はありません（更新で受け取った場合は、初回だけ公式サイトから自動でダウンロードします）。
-(2) ドライバー導入済みのドングルは、機種名の項目としてプルダウンに自動で表示され、そのまま選んで受信を始められます（RTL-SDR Blog V4／V4Lは機種名で表示されます）。
-(3) NOW ONと詳細/周波数の表示文字を、全体に太字にしました。
-(4) RTL-SDR Blog V4とV4Lは同梱のドライバー部品で対応していますが、実機での確認はまだです。
+(1) Added "Install the RTL-SDR driver..." at the bottom of the receiver pull-down. Choosing it opens a small window that shows the dongle connection and driver status, and the driver (WinUSB) can be installed on the spot. There is no need to look for Zadig separately (when received through an update, it is downloaded automatically from the official site the first time only).
+(2) A dongle whose driver has been installed appears automatically in the pull-down by its model name, ready to select and start receiving (RTL-SDR Blog V4 / V4L are shown by model name).
+(3) The NOW ON and detail/frequency display text was made bold throughout.
+(4) RTL-SDR Blog V4 and V4L are supported by the included driver parts, but have not been tested on real hardware yet.
 
-【初めての方へ】
-このページのファイルは「更新専用」です。フル版は Google ドライブにあります。
-・本体のみ版: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing
-・VIGIL同梱版: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing
+[For new users]
+The files on this page are an update-only package. The full version is on Google Drive.
+- Main package only: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing
+- With VIGIL tools: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing

@@ -1,30 +1,18 @@
 Midnight SDR v0.9.0
 
-(1) DUAL受信を追加しました。受信機1台で、同じ帯域内の2局を左と右で同時に聴き比べできます。モードの並びの「DUAL」ボタンを押すと詳細窓がB局用に切り替わり、メイン波形の右クリックでもB局を合わせられます。B局の音量はメインと別に変えられます。
+(1) Added DUAL reception. With one receiver, you can listen to two stations in the same band at once, one on the left and one on the right. Press the "DUAL" button in the mode row and the detail window switches to station B. Station B can also be tuned by right-clicking on the main waveform. Station B has its own volume, separate from the main one.
+(2) Added parallel reception. With the "PARALLEL" button, a second receiver can be used at the same time in a separate window. You can search on another frequency with the second receiver while listening on the main one. Frequencies can be changed with the number keys and arrow keys too.
+(3) Added a "3D globe" display to the large HFDL map (switchable with the 2D map).
+(4) Greatly reduced audio dropouts when receiving at 2 MHz with PERSEUS. Also reduced the grating noise when dragging the BW edge in SAM.
+(5) Adjusted the SINPO auto-measurement. Interference (I) is a little more generous, fading (P) a little stricter, and the measurement now takes into account interference removed with a notch.
+(6) Settings and event records can now be backed up and restored as a whole (from a button in the settings panel).
+(7) Event cards are now saved in the "cards" folder inside the software folder. The folder can be opened from the settings panel.
+(8) The text in the detail / frequency tables was made larger.
+(9) Fixed the sample rate and SPAN sometimes changing without being noticed. Each receiver now remembers its last rate.
+(10) Fixed the lower section height in the calibration / measurement window returning on its own after being adjusted.
+(11) HFDL decoding was separated so the screen stays responsive while receiving. Also fixed a shaky movement when moving with the arrow keys at the highest picture quality.
+(12) Added a "USER2" column to the frequency lists. Also fixed the notch display on the enlarged screen (only one notch line is shown, on the side where it was placed).
 
-(2) パラレル受信を追加しました。「PARALLEL」ボタンで、2台目の受信機を別窓で同時に受信できます。メインで聞きながら、もう1台で別の周波数を探す使い方ができます。周波数は数字キーや矢印キーでも変えられます。
-
-(3) HFDLの大きな地図に「3D地球儀」の表示を追加しました（2D地図と切り替えできます）。
-
-(4) PERSEUSで2MHz受信したときの音の途切れを大幅に減らしました。あわせて、SAMで帯域幅の端をドラッグしたときのゴリゴリ音も減らしました。
-
-(5) SINPO自動測定の判定を調整しました。混信（I）は少し甘く、フェージング（P）は少し渋くし、ノッチで混信を切った分も判定に反映されるよう測定方法を見直しました。
-
-(6) 設定やイベントの記録を、まるごとバックアップ／復元できるようにしました（設定パネルのボタンから使えます）。
-
-(7) イベントのカードの保存先を、ソフトフォルダー内の cards フォルダーに統一しました。設定パネルからフォルダーを開けます。
-
-(8) 詳細／周波数の表の文字を大きくしました。
-
-(9) サンプルレートやSPANが、気がつくと変わってしまうことがある問題を直しました。受信機ごとに前回のレートを覚えるようにもしました。
-
-(10) 校正・測定の窓で、合わせた下段の高さが勝手に戻ってしまう問題を直しました。
-
-(11) HFDLのデコード処理を分けて、受信中も画面が重くなりにくくしました。また、最高画質で矢印キー移動したときのプルプルする動きも直しました。
-
-(12) 周波数リストに「USER2」の欄を追加しました。拡大画面のノッチ表示も直しました（ノッチは置いた側に1本だけ出ます）。
-
-
-このページのファイルは「更新専用」です。フル版は Google ドライブにあります。
-・本体のみ版: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing
-・VIGIL同梱版: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing
+The files on this page are an update-only package. The full version is on Google Drive.
+- Main package only: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing
+- With VIGIL tools: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing

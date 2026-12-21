@@ -1,11 +1,13 @@
 Midnight SDR v1.1.0
 
-(1) WEFAXイベント「Weather Chart」を追加しました。世界26局・95波が対象で、開始の合図を捉えて天気図が300行以上描けたらクリアになります。クリアすると表彰カードが作れます。
-(2) FT8／HFDL／WEFAXの大きな表示を、別窓からメイン画面と一体のドロップダウンに変えました。ボタン1つで画面いっぱいに広がり、もう一度押すと戻ります。
-(3) 「Decoder Drop-Down Menu ▼」ボタンを追加しました。デコーダーとイベントを、2〜3列の大きなメニューから選べます。
-(4) 大きな表示の中の操作パネルも、上から下りてくるドロップダウンに統一しました。その場所だけで操作が全部できます。
-(5) AIR MAILのイベント窓で周波数を押すと、HFDLのデコードが自動で始まるようにしました。
-(6) デコーダーの状態表示が、選んだ表示言語に追随しない不具合を直しました。
-(7) DRMイベント「Dream Wave」の対象に2波を追加しました（全53波）。
+(1) Added the WEFAX event "Weather Chart". It covers 26 stations and 95 frequencies worldwide. You clear a frequency when the start signal is caught and the weather chart is drawn for 300 lines or more. An award card can be made for each clear.
+(2) The large FT8 / HFDL / WEFAX displays are no longer separate windows. They are now drop-downs built into the main screen. One button press spreads them across the screen, and another press puts them back.
+(3) Added the "Decoder Drop-Down Menu" button. Decoders and events can be chosen from a large menu in 2-3 columns.
+(4) The control panels inside the large displays are now drop-downs from the top as well. Everything can be operated from that place alone.
+(5) In the AIR MAIL event window, clicking a frequency now starts HFDL decoding automatically.
+(6) Fixed the decoder status text not following the selected display language.
+(7) Added 2 frequencies to the DRM event "Dream Wave" (53 in total).
 
-フル版は Google ドライブにあります。本体のみ版: https://drive.google.com/file/d/1qGpntfG_qmzvQlwjlDjvXwVOuDSL6--_/view?usp=sharing ／ VIGIL同梱版: https://drive.google.com/file/d/1NX03XV9B64heWbrPWspV5zGfBaoHIeD4/view?usp=sharing このファイルは更新専用です。
+The files on this page are an update-only package. The full version is on Google Drive.
+- Main package only: https://drive.google.com/file/d/1qGpntfG_qmzvQlwjlDjvXwVOuDSL6--_/view?usp=sharing
+- With VIGIL tools: https://drive.google.com/file/d/1NX03XV9B64heWbrPWspV5zGfBaoHIeD4/view?usp=sharing
