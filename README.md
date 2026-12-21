@@ -30,7 +30,7 @@ AM / SAM / LSB / USB / CW / NFM / WFM / DRM, with built-in decoders for FT8, NAV
 
 ## First, switch the language
 
-The program starts in Japanese. Open the Settings panel (the icon at the top left of the main window), find the row labeled "言語 / Language", and select your language. Six languages are available: Japanese, English, Simplified Chinese, Traditional Chinese, Korean and Russian. The manual is multilingual too.
+The program starts in Japanese. Open the Settings panel (the icon at the top left of the main window), find the Language row, and select your language. Six languages are available: Japanese, English, Simplified Chinese, Traditional Chinese, Korean and Russian. The manual is multilingual too.
 
 ## Download
 
@@ -70,11 +70,3 @@ Full license texts are included in the `licenses` folder of the package.
 ## Note for users outside Japan
 
 The bundled FM station list covers Japanese stations only. If you are outside Japan, you can delete `app/fm_list.csv` (the FM list will simply be empty), or replace it with your own CSV list in the same format. You can also register your own lists in the USER list.
-
----
-
-# Midnight SDR（日本語）
-
-Windows 11（64ビット）用の、無料のSDR受信ソフトです。PERSEUS／Airspy HF+ Discovery に直接接続でき、その他の受信機は SoapySDR 経由で使えます。AM／SAM／LSB／USB／CW／NFM／WFM／DRM 対応で、FT8・NAVTEX（424kHz和文含む）・WEFAX・SSTV・AIS・Radiogram・HFDL のデコーダーを内蔵しています。
-
-フル版（v0.8.0）は Google ドライブにあります。本体のみ版: https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing ／ VIGIL同梱版: https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing その後の更新は、ソフト内の自動更新でそのまま届きます。
