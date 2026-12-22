@@ -1,0 +1,10 @@
+Midnight SDR v1.4.0
+
+(1) The spectrum display was reworked. The main spectrum now uses a 16,384-point FFT with power-domain averaging in the core (about 8 averages), so the noise floor no longer bristles with phantom peaks that are not really there, and weak signals stand out better than before. The detail display keeps the large FFT, as before.
+(2) NOW ON Lists: the edit screen now lets you choose any of your lists, and memory bank channels can also be selected as lists. Stations registered in a memory channel are treated as on the air all day (0000-2400). Memory channels are for viewing and tuning on the NOW ON side; edit them in the Memory tab.
+(3) Memory banks can now be renamed. Use the "Rename" button next to the bank selector in the Memory tab. The name you give also appears in the NOW ON Lists choices, and registering a blank name restores the original name.
+(4) The two preset memory channels that came with the app were removed from the default banks, so the memory now has 8 banks (240 stations). This only changes the factory defaults; stations and banks you saved yourself are not touched.
+(5) The band-linked step is back: entering WFM sets the left/right step to 100 kHz, and leaving WFM sets it back to 5 kHz. The up/down step and the mouse-wheel step are unchanged.
+(6) Dream Wave (the DRM event) now includes CGTN Radio as a regular target: five new frequencies (9490, 9540, 13690, 17540 and 17750 kHz), and CGTN Radio also shares three frequencies that were already in the event (17590, 17830 and 17870 kHz). The event now has 58 frequencies in total. Your clear records up to now are kept as they are.
+
+The full version (v1.0.0) is on Google Drive. Main package only: https://drive.google.com/file/d/1qGpntfG_qmzvQlwjlDjvXwVOuDSL6--_/view?usp=sharing / With VIGIL tools: https://drive.google.com/file/d/1NX03XV9B64heWbrPWspV5zGfBaoHIeD4/view?usp=sharing This file is an update-only package.
