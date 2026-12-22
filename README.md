@@ -30,18 +30,20 @@ AM / SAM / LSB / USB / CW / NFM / WFM / DRM, with built-in decoders for FT8, NAV
 
 ## First, switch the language
 
-The program starts in Japanese. Open the Settings panel (the icon at the top left of the main window), find the Language row, and select your language. Six languages are available: Japanese, English, Simplified Chinese, Traditional Chinese, Korean and Russian. The manual is multilingual too.
+The program starts in English the first time you run it. To use another language, open the Settings panel (the icon at the top left of the main window), find the Language row, and select your language. Six languages are available: Japanese, English, Simplified Chinese, Traditional Chinese, Korean and Russian. The manual is multilingual too.
 
 ## Download
 
-The full package (v0.8.0) is on Google Drive:
+The full package (v1.0.0) is on Google Drive:
 
-- `MidnightSDR_v080_Windows.zip` — main package
-  https://drive.google.com/file/d/1_ZyP6FiKK5LQZzpPGsygkwBK_0HSWIEd/view?usp=sharing
-- `MidnightSDR_v080_with_VIGIL_tools_Windows.zip` — with the VIGIL tools
-  https://drive.google.com/file/d/1uG8hMVeS8ehDrTD1vg-IQtVZXfrZqnHy/view?usp=sharing
+- Main package only (70,505,299 bytes)
+  https://drive.google.com/file/d/1qGpntfG_qmzvQlwjlDjvXwVOuDSL6--_/view?usp=sharing
+- With the VIGIL tools (132,893,493 bytes)
+  https://drive.google.com/file/d/1NX03XV9B64heWbrPWspV5zGfBaoHIeD4/view?usp=sharing
 
 Extract the ZIP and start `MidnightSDR.exe`. No installation is needed. After that, updates arrive through the built-in updater.
+
+The latest update (v1.3.0) is also available from the Releases page on GitHub.
 
 ## About DRM audio
 
