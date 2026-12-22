@@ -53,6 +53,10 @@ Reception reports and feedback are very welcome via GitHub Issues or the "Now on
 
 Free software, no warranty. Not an official product of any receiver manufacturer.
 
+## License
+
+Midnight SDR is freeware. (c) Komatsubara. You may download and use it free of charge. Redistribution of the unmodified package is allowed. Modification and redistribution of modified versions, and selling the software, are not allowed without permission. This software is not open source. See the LICENSE file for the full text. Third-party components are under their own licenses (see Credits below).
+
 ## Credits
 
 Midnight SDR is built with the work of many projects. Thank you to all of them.
