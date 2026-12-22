@@ -43,7 +43,7 @@ The full package (v1.0.0) is on Google Drive:
 
 Extract the ZIP and start `MidnightSDR.exe`. No installation is needed. After that, updates arrive through the built-in updater.
 
-The latest update (v1.3.0) is also available from the Releases page on GitHub.
+The latest update (v1.4.0) is also available from the Releases page on GitHub.
 
 ## About DRM audio
 
