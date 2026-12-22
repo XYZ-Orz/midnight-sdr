@@ -1,0 +1,15 @@
+Midnight SDR v1.3.0
+
+(1) New "Noise Control" panel. NB, Auto NB, ANF, the spectrum NR, the Floor Noise Eraser, the volume leveler and the EQ are now gathered in one drop-down panel that opens from the right side of the main waveform. The Auto buttons are teal, so it is easy to see which ones are on.
+(2) Added "AUTO NR", a stronger spectrum noise reduction for voice (OFF by default), and an "IF Auto Notch" that tracks and removes up to five steady tones in the IF stage (OFF by default). Both work on the listening audio only and do not affect the decoders.
+(3) Added a voice-only AI noise reduction, "RNNoise" (OFF by default, with a strength slider). It works on the listening audio in AM / SAM / SSB / NFM. It is made for voice, so it is not suited to music.
+(4) On the detail screen in LSB / USB, you can now drag the carrier-side edge of the bandwidth inward. The tuning does not move, so the pitch of the voice stays the same. The shift is remembered for each sideband.
+(5) The WFM bandwidth is now 50 to 200 kHz and the receiver filter follows it, with its own mouse-wheel step. The NFM bandwidth is now 3 to 25 kHz.
+(6) Added a squelch in the Noise Control panel (NFM / WFM / AM / SAM, OFF by default), with a threshold slider and a bar that shows the signal level and the boundary.
+(7) FM SINPO, first stage: in WFM, "S" is now judged mainly from the signal-to-noise ratio and "P" from how much the whole-band power varies, so local FM stations read more sensibly. The signal meter in WFM was also fixed. The "I" (interference) judgement now follows the real channel filter, with a safeguard against very strong stations next door.
+(8) Each mode now remembers the bandwidth you last used in it and restores it when you come back. The CW 500 Hz and DRM 10 kHz settings apply only the first time you enter those modes. The detail display width no longer widens by itself outside WFM / NFM.
+(9) The FM targets of the SWL Stamp Rally are now every 100 kHz: 321 FM frequencies, 1,802 frequencies in total. Your clear records up to now are kept as they are.
+(10) On a fresh install with no settings yet, the app now starts in English. If you have already chosen a language, your choice is kept.
+(11) Fixed a horizontal scroll bar that could appear in narrow windows, and fixed a few labels that stayed in Japanese for a moment during SINPO measurement. They now follow the display language.
+
+The full version (v1.0.0) is on Google Drive. Main package only: https://drive.google.com/file/d/1qGpntfG_qmzvQlwjlDjvXwVOuDSL6--_/view?usp=sharing / With VIGIL tools: https://drive.google.com/file/d/1NX03XV9B64heWbrPWspV5zGfBaoHIeD4/view?usp=sharing This file is an update-only package.
