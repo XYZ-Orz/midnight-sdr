@@ -15,3 +15,4 @@ Midnight SDR v1.5.0
 (7) Optional add-on: DeepFilterNet3, a stronger AI noise reduction for voice, is available as a separate download. It is a bit heavy and works best on very noisy voice signals; for normal broadcasts the built-in RNNoise may sound more natural. Download: https://drive.google.com/file/d/1AUwmyHCvu1jbIFi2bcvSuCLyzqXJAe00/view?usp=sharing - unzip it and put gnu-deepfilter.dll in the MidnightSDR folder, and the DeepFilterNet3 button in the Noise Control panel becomes available.
 
 The full version (v1.0.0) is on Google Drive. Main package only: https://drive.google.com/file/d/1qGpntfG_qmzvQlwjlDjvXwVOuDSL6--_/view?usp=sharing / With VIGIL tools: https://drive.google.com/file/d/1NX03XV9B64heWbrPWspV5zGfBaoHIeD4/view?usp=sharing This file is an update-only package.
+
