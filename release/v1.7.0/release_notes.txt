@@ -1,0 +1,41 @@
+Midnight SDR v1.7.0
+
+(1) New "Rec. / Play" tab: all IQ playback controls are in one place, with a Stop button and A-B repeat. The IQ recording folder can also be chosen there. The Detail tab is now simply "Detail".
+
+(2) IQ timer recording: schedule band IQ recordings with a UTC start time, length, center frequency and sample rate. A medium-wave ID timer is also included: it records around the top of each hour (and half hour) inside a time band you set.
+
+(3) FNE "Music" button (in the Detail tab and the Noise Control panel): protects music from being cut by the floor noise eraser. While it is holding, the button turns amber. Weak-station talk protection was added to Auto mode, and the Music mode now cuts about 10 dB less deeply.
+
+(4) The volume slider now has tick marks and a % readout. The DUAL B volume and the parallel window also show %. The Vol. label and the Mute button are smaller, and the slider is longer.
+
+(5) Signal meter: more color steps (blue, cyan, green, yellow, orange, red) and a smoother, livelier needle.
+
+(6) The floor noise sliders were re-scaled so the weaker end can be adjusted more finely. Saved settings keep the same effect as before.
+
+(7) NOW ON lists are now sorted: on-air stations first, then by how soon the next broadcast starts.
+
+(8) The SINPO display moved next to the frequency display: the label and the digits are stacked in two lines, aligned in columns. The DRM station name is now shown in a larger digital-style font where the mode/BW line was; the "DRM" prefix and the "getting station name" progress text were removed (see DRM Info for details).
+
+(9) The "BW" heading in the Detail tab now shows the current value (for example "BW 6.0") in orange, and the receive bandwidth band on the spectrum is orange too.
+
+(10) The "Lite" color scheme now uses a deeper gray background so text is easier to read; in that scheme the BW value is shown in dark orange.
+
+(11) Band plan fixes: moving to medium wave now sets the bandwidth to 6 kHz, and longwave broadcast frequencies (153-279 kHz) now select AM.
+
+(12) The span is now limited to 95% of the sample rate, so CENTER LOCK stays effective even at the widest setting. (The FULL view of the waterfall window is unchanged.)
+
+(13) Long IQ recordings: recordings over 4 GB now continue in a single RF64 file, and the center frequency and the start/stop times (UTC) are stored inside the file, so other software can line up the frequency on playback.
+
+(14) Faster drawing: the waterfall drawing now needs about one tenth of the CPU for that part. A trial "Use GPU rendering" option was added to the settings (off by default, takes effect after a restart, and falls back to normal drawing automatically if it cannot be used).
+
+(15) New setting: "Pause display while IQ recording" (off by default). During a band IQ recording, the spectrum/waterfall drawing and the display FFT pause, leaving more headroom for the recording.
+
+(16) Tooltips now appear only while you hold the right mouse button on a control. You can change this back to hover, or turn tooltips off, in the settings.
+
+(17) Waterfall: in the blue palette, the strongest signals are now shown in red.
+
+(18) Fixed places where Japanese text remained in other languages (the Rec. / Play tab, the calendar button tooltip, and the list editor).
+
+(19) Optional add-on: DeepFilterNet3, a stronger AI noise reduction for voice, is available as a separate download. It is a bit heavy and works best on very noisy voice signals; for normal broadcasts the built-in RNNoise may sound more natural. Download: https://drive.google.com/file/d/1AUwmyHCvu1jbIFi2bcvSuCLyzqXJAe00/view?usp=sharing - unzip it and put gnu-deepfilter.dll in the MidnightSDR folder, and the DeepFilterNet3 button in the Noise Control panel becomes available.
+
+The full version (v1.0.0) is on Google Drive. Main package only: https://drive.google.com/file/d/1qGpntfG_qmzvQlwjlDjvXwVOuDSL6--_/view?usp=sharing / With VIGIL tools: https://drive.google.com/file/d/1NX03XV9B64heWbrPWspV5zGfBaoHIeD4/view?usp=sharing This file is an update-only package.
