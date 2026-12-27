@@ -1,0 +1,11 @@
+Midnight SDR v1.9.0
+
+(1) IQ recording: a small window now asks where to save before recording starts. The recording folder is the default, and the folder you choose is remembered. The Record / Playback tab also opens by itself when recording starts.
+(2) If the chosen folder cannot be written to (for example, an external drive that is not connected), the recording is saved in the recording folder instead, and a window now tells you so. No more recordings that seem to have disappeared.
+(3) The button at the right end of the tab row is now labeled "Play / Record / Save folder" in larger letters, so it is clear that playback, recording and the save-folder setting are all in there.
+(4) Center Lock: turning it OFF no longer makes the display jump. The view stays where it was, and paging continues from there. (Thanks to a report on the forum.)
+(5) Parallel window: the receiver's frequency calibration is now applied there too. With a calibrated receiver (for example Perseus), the sound could warble, especially in SAM. This is fixed.
+(6) HFDL: the map can now be opened from the AIR MAIL event page, with the received data shown beside the map. Great-circle routes between ground stations and aircraft, aircraft symbols on the map, and a "Frequencies in use (latest)" panel read from squitter messages were added.
+(7) Optional add-on: DeepFilterNet3, a stronger AI noise reduction for voice, is available as a separate download. It is a bit heavy and works best on very noisy voice signals; for normal broadcasts the built-in RNNoise may sound more natural. Download: https://drive.google.com/file/d/1AUwmyHCvu1jbIFi2bcvSuCLyzqXJAe00/view?usp=sharing - unzip it and put gnu-deepfilter.dll in the MidnightSDR folder, and the DeepFilterNet3 button in the Noise Control panel becomes available.
+New to Midnight SDR? The full version (v1.8.0) is on Google Drive: https://drive.google.com/file/d/1VMwN0a8x_71N7WidljR1Q2_66yuHznxk/view?usp=sharing - install it first, then apply this update.
+This file is an update-only package.
