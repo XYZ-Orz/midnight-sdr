@@ -11,6 +11,6 @@ Midnight SDR v1.8.0
 (9) In the frequency list at the bottom right, press and hold a station name to see that station's details.
 (10) The Credits / Licenses window now follows the UI language.
 (11) Noise Control: while music is playing, the spectral gate now eases off, so music is less likely to be cut.
-(12) Optional add-on: DeepFilterNet3, a stronger AI noise reduction for voice, is available as a separate download. It is a bit heavy and works best on very noisy voice signals; for normal broadcasts the built-in RNNoise may sound more natural. Download: https://drive.google.com/file/d/1AUwmyHCvu1jbIFi2bcvSuCLyzqXJAe00/view?usp=sharing - unzip it and put gnu-deepfilter.dll in the MidnightSDR folder, and the DeepFilterNet3 button in the Noise Control panel becomes available.
+(12) Optional add-on: DeepFilterNet3, a stronger AI noise reduction for voice, is available as a separate download. It is a bit heavy and works best on very noisy voice signals; for normal broadcasts the built-in RNNoise may sound more natural. Download: https://drive.google.com/uc?export=download&id=1AUwmyHCvu1jbIFi2bcvSuCLyzqXJAe00 - unzip it and put gnu-deepfilter.dll in the MidnightSDR folder, and the DeepFilterNet3 button in the Noise Control panel becomes available.
 The full version (v1.8.0) is on Google Drive: https://drive.google.com/file/d/1VMwN0a8x_71N7WidljR1Q2_66yuHznxk/view?usp=sharing
 This file is an update-only package.
