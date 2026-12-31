@@ -1,0 +1,15 @@
+Midnight SDR v1.13.3
+
+(1) New FT8 event: "DX PASSPORT". Collect the countries of the stations you decode on FT8 - all 340 DXCC entities, shown with flags. Awards start at 10 countries. (Country data: AD1C Country Files - see the credits in the app.)
+(2) WEFAX schedule: a new schedule page in the WEFAX decoder lists the broadcast times of WEFAX stations worldwide and counts down to the next start. You can move between the schedule and the WEFAX event page with the buttons, and start receiving straight from the schedule.
+(3) While WEFAX is selected, the noise processing (NB, NBN, NR and the gates) now stays suspended, not only while decoding. This removes the crackling noise while waiting for a fax.
+(4) WEFAX event: a frequency could clear the moment you tuned to it, because lines drawn earlier on another frequency were counted. Only the lines drawn on that frequency count now.
+(5) WEFAX event: the clear conditions are wider. Besides "start signal + 300 lines", a frequency now also clears with 1000 or more lines plus proof (sync lock, end signal, or chart content) when you missed the start.
+(6) FT8 large window: the band buttons are now arranged in 3 rows, so the decoded-stations table has more room.
+(7) The status bar is tidier: the dropped-samples counter is hidden while nothing is dropped, and appears in red when drops start. The count is also shown in the status line at the bottom of the settings panel.
+(8) Fixed Japanese text remaining in the WEFAX screens when the display language was not Japanese (the event description, the schedule button, headings and guide text in the large window, and the receiving status line).
+(9) Correction: the DeepFilterNet3 add-on file (gnu-deepfilter.dll) belongs in the "app" folder inside MidnightSDR (the same folder as sdr_core.dll), not in the MidnightSDR folder itself. Earlier notes said otherwise - sorry for the confusion.
+(10) Free optional add-on: the LRPT pack (SatDump 1.2.2 and the LRPT test samples, about 82 MB) is a separate download: https://drive.google.com/uc?export=download&id=1X2AqVFZwx40Mn7YkeTGFMlbtVCXQeTdM - unzip it into your MidnightSDR folder, so that the "tools" and "samples" folders sit next to "app", and the LRPT image window becomes available. You do not need the pack for the other features. (The file is large, so Google Drive may show a page saying it cannot scan the file for viruses; choose "Download anyway".)
+(11) Optional add-on: DeepFilterNet3, a stronger AI noise reduction for voice, is available as a separate download. It is a bit heavy and works best on very noisy voice signals; for normal broadcasts the built-in RNNoise may sound more natural. Download: https://drive.google.com/uc?export=download&id=1AUwmyHCvu1jbIFi2bcvSuCLyzqXJAe00 - unzip it and put gnu-deepfilter.dll in the "app" folder inside MidnightSDR (the same folder as sdr_core.dll), and the DeepFilterNet3 button in the Noise Control panel becomes available.
+New to Midnight SDR? The full version (v1.8.0) is on Google Drive: https://drive.google.com/file/d/1VMwN0a8x_71N7WidljR1Q2_66yuHznxk/view?usp=sharing - install it first, then apply this update.
+This file is an update-only package.
