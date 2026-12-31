@@ -30,6 +30,46 @@
   "drm": false
  },
  {
+  "freq_hz": 531000,
+  "station": "NHK AM 盛岡",
+  "station_en": "NHK AM Morioka",
+  "itu": "JPN",
+  "loc": "盛岡",
+  "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 531000,
+  "station": "NHK AM 新居浜",
+  "station_en": "NHK AM Niihama",
+  "itu": "JPN",
+  "loc": "新居浜",
+  "power_kw": "0.5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 531000,
+  "station": "NHK AM 伊万里",
+  "station_en": "NHK AM Imari",
+  "itu": "JPN",
+  "loc": "伊万里",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 531000,
+  "station": "NHK AM 名護",
+  "station_en": "NHK AM Nago",
+  "itu": "JPN",
+  "loc": "名護",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 540000,
   "station": "Akashvani Aizawl",
   "station_en": "Akashvani Aizawl",
@@ -160,6 +200,76 @@
   "drm": false
  },
  {
+  "freq_hz": 540000,
+  "station": "NHK AM 山形",
+  "station_en": "NHK AM Yamagata",
+  "itu": "JPN",
+  "loc": "山形",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 540000,
+  "station": "NHK AM 松本",
+  "station_en": "NHK AM Matsumoto",
+  "itu": "JPN",
+  "loc": "松本",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 540000,
+  "station": "NHK AM 七尾",
+  "station_en": "NHK AM Nanao",
+  "itu": "JPN",
+  "loc": "七尾",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 540000,
+  "station": "NHK AM 北九州",
+  "station_en": "NHK AM Kitakyushu",
+  "itu": "JPN",
+  "loc": "北九州",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 540000,
+  "station": "NHK AM 宮崎",
+  "station_en": "NHK AM Miyazaki",
+  "itu": "JPN",
+  "loc": "宮崎",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 540000,
+  "station": "NHK AM 石垣",
+  "station_en": "NHK AM Ishigaki",
+  "itu": "JPN",
+  "loc": "石垣",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "drm": false,
+  "freq_hz": 540000,
+  "itu": "KWT",
+  "loc": "",
+  "power_kw": "",
+  "station": "Radio Kuwait Main Arabic Programme",
+  "station_en": "Radio Kuwait Main Arabic Programme",
+  "time": ""
+ },
+ {
   "freq_hz": 549000,
   "station": "Akashvani Ranchi",
   "station_en": "Akashvani Ranchi",
@@ -236,6 +346,16 @@
   "itu": "CHN",
   "loc": "Zhengzhou",
   "power_kw": "25",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 549000,
+  "station": "NHK AM 那覇",
+  "station_en": "NHK AM Naha",
+  "itu": "JPN",
+  "loc": "豊見城",
+  "power_kw": "10",
   "time": "",
   "drm": false
  },
@@ -346,6 +466,26 @@
   "itu": "CHN",
   "loc": "Fuzhow (Pingtan)",
   "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 558000,
+  "station": "ラジオ関西 神戸",
+  "station_en": "Radio Kansai Kobe",
+  "itu": "JPN",
+  "loc": "神戸",
+  "power_kw": "20",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 558000,
+  "station": "Sawt al-Arab",
+  "station_en": "Sawt al-Arab (Voice of the Arabs)",
+  "itu": "EGY",
+  "loc": "Cairo",
+  "power_kw": "",
   "time": "",
   "drm": false
  },
@@ -466,6 +606,16 @@
   "itu": "CHN",
   "loc": "Tianjin",
   "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 567000,
+  "station": "NHK AM 札幌",
+  "station_en": "NHK AM Sapporo",
+  "itu": "JPN",
+  "loc": "札幌",
+  "power_kw": "100",
   "time": "",
   "drm": false
  },
@@ -636,6 +786,36 @@
   "itu": "CHN",
   "loc": "Kunming",
   "power_kw": "200",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 576000,
+  "station": "NHK AM 大船渡",
+  "station_en": "NHK AM Ofunato",
+  "itu": "JPN",
+  "loc": "大船渡",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 576000,
+  "station": "NHK AM 浜松",
+  "station_en": "NHK AM Hamamatsu",
+  "itu": "JPN",
+  "loc": "浜松",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 576000,
+  "station": "NHK AM 鹿児島",
+  "station_en": "NHK AM Kagoshima",
+  "itu": "JPN",
+  "loc": "鹿児島",
+  "power_kw": "10",
   "time": "",
   "drm": false
  },
@@ -890,6 +1070,46 @@
   "drm": false
  },
  {
+  "freq_hz": 585000,
+  "station": "NHK AM 釧路",
+  "station_en": "NHK AM Kushiro",
+  "itu": "JPN",
+  "loc": "釧路",
+  "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 585000,
+  "station": "NHK AM 舞鶴",
+  "station_en": "NHK AM Maizuru",
+  "itu": "JPN",
+  "loc": "舞鶴",
+  "power_kw": "0.5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 585000,
+  "station": "NHK AM 古座",
+  "station_en": "NHK AM Koza",
+  "itu": "JPN",
+  "loc": "古座",
+  "power_kw": "0.5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 585000,
+  "station": "NHK AM 岩国",
+  "station_en": "NHK AM Iwakuni",
+  "itu": "JPN",
+  "loc": "岩国",
+  "power_kw": "0.3",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 590000,
   "station": "KHAR",
   "station_en": "KHAR",
@@ -996,6 +1216,16 @@
   "itu": "CHN",
   "loc": "Lhasa (Chengguan)",
   "power_kw": "200",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 594000,
+  "station": "NHK AM 東京",
+  "station_en": "NHK AM Tokyo",
+  "itu": "JPN",
+  "loc": "東京",
+  "power_kw": "300",
   "time": "",
   "drm": false
  },
@@ -1320,6 +1550,36 @@
   "drm": false
  },
  {
+  "freq_hz": 603000,
+  "station": "NHK AM 帯広",
+  "station_en": "NHK AM Obihiro",
+  "itu": "JPN",
+  "loc": "帯広",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 603000,
+  "station": "NHK AM 岡山",
+  "station_en": "NHK AM Okayama",
+  "itu": "JPN",
+  "loc": "岡山",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 603000,
+  "station": "RIK Triton (CyBC Radio 3)",
+  "station_en": "RIK Triton (CyBC Radio 3)",
+  "itu": "CYP",
+  "loc": "Nicosia",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 610000,
   "station": "WIOD",
   "station_en": "WIOD",
@@ -1560,6 +1820,16 @@
   "drm": false
  },
  {
+  "freq_hz": 612000,
+  "station": "NHK AM 福岡",
+  "station_en": "NHK AM Fukuoka",
+  "itu": "JPN",
+  "loc": "福岡",
+  "power_kw": "100",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 620000,
   "station": "KGTL",
   "station_en": "KGTL",
@@ -1706,6 +1976,36 @@
   "itu": "CHN",
   "loc": "Dada",
   "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 621000,
+  "station": "NHK AM 旭川",
+  "station_en": "NHK AM Asahikawa",
+  "itu": "JPN",
+  "loc": "旭川",
+  "power_kw": "3",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 621000,
+  "station": "NHK AM 飯田",
+  "station_en": "NHK AM Iida",
+  "itu": "JPN",
+  "loc": "飯田",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 621000,
+  "station": "NHK AM 延岡",
+  "station_en": "NHK AM Nobeoka",
+  "itu": "JPN",
+  "loc": "延岡",
+  "power_kw": "1",
   "time": "",
   "drm": false
  },
@@ -1860,6 +2160,16 @@
   "drm": false
  },
  {
+  "drm": false,
+  "freq_hz": 630000,
+  "itu": "KWT",
+  "loc": "",
+  "power_kw": "",
+  "station": "Radio Kuwait Holy Quran Programme",
+  "station_en": "Radio Kuwait Holy Quran Programme",
+  "time": ""
+ },
+ {
   "freq_hz": 639000,
   "station": "Akashvani Kohima",
   "station_en": "Akashvani Kohima",
@@ -1916,6 +2226,26 @@
   "itu": "CHN",
   "loc": "Chayu",
   "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 639000,
+  "station": "NHK AM 大分",
+  "station_en": "NHK AM Oita",
+  "itu": "JPN",
+  "loc": "大分",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 639000,
+  "station": "STVラジオ 函館",
+  "station_en": "STV Radio Hakodate",
+  "itu": "JPN",
+  "loc": "函館",
+  "power_kw": "5",
   "time": "",
   "drm": false
  },
@@ -2126,6 +2456,16 @@
   "itu": "CHN",
   "loc": "朝阳市",
   "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 648000,
+  "station": "NHK AM 富山",
+  "station_en": "NHK AM Toyama",
+  "itu": "JPN",
+  "loc": "富山",
+  "power_kw": "5",
   "time": "",
   "drm": false
  },
@@ -2570,6 +2910,16 @@
   "drm": false
  },
  {
+  "freq_hz": 666000,
+  "station": "NHK AM 大阪",
+  "station_en": "NHK AM Osaka",
+  "itu": "JPN",
+  "loc": "大阪",
+  "power_kw": "100",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 670000,
   "station": "KBOI",
   "station_en": "KBOI",
@@ -2780,6 +3130,36 @@
   "drm": false
  },
  {
+  "freq_hz": 675000,
+  "station": "NHK AM 函館",
+  "station_en": "NHK AM Hakodate",
+  "itu": "JPN",
+  "loc": "函館",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 675000,
+  "station": "NHK AM 山口",
+  "station_en": "NHK AM Yamaguchi",
+  "itu": "JPN",
+  "loc": "山口",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "drm": false,
+  "freq_hz": 675000,
+  "itu": "QAT",
+  "loc": "",
+  "power_kw": "",
+  "station": "Qatar Radio",
+  "station_en": "Qatar Radio",
+  "time": ""
+ },
+ {
   "freq_hz": 680000,
   "station": "KBRW",
   "station_en": "KBRW",
@@ -2986,6 +3366,36 @@
   "itu": "TWN",
   "loc": "臺北",
   "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 684000,
+  "station": "NHK AM 長崎",
+  "station_en": "NHK AM Nagasaki",
+  "itu": "JPN",
+  "loc": "長崎",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 684000,
+  "station": "IBC岩手放送 盛岡",
+  "station_en": "IBC Radio Morioka",
+  "itu": "JPN",
+  "loc": "盛岡",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 684000,
+  "station": "IBC岩手放送 大船渡",
+  "station_en": "IBC Radio Ofunato",
+  "itu": "JPN",
+  "loc": "大船渡",
+  "power_kw": "1",
   "time": "",
   "drm": false
  },
@@ -3810,6 +4220,16 @@
   "drm": false
  },
  {
+  "freq_hz": 720000,
+  "station": "KBCラジオ 北九州",
+  "station_en": "KBC Radio Kitakyushu",
+  "itu": "JPN",
+  "loc": "北九州",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 729000,
   "station": "Akashvani Guwahati",
   "station_en": "Akashvani Guwahati",
@@ -3896,6 +4316,16 @@
   "itu": "CHN",
   "loc": "",
   "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 729000,
+  "station": "NHK AM 名古屋",
+  "station_en": "NHK AM Nagoya",
+  "itu": "JPN",
+  "loc": "名古屋",
+  "power_kw": "50",
   "time": "",
   "drm": false
  },
@@ -4026,6 +4456,36 @@
   "itu": "TWN",
   "loc": "",
   "power_kw": "100",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 738000,
+  "station": "北日本放送 富山",
+  "station_en": "KNB Radio Toyama",
+  "itu": "JPN",
+  "loc": "富山",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 738000,
+  "station": "北日本放送 高岡",
+  "station_en": "KNB Radio Takaoka",
+  "itu": "JPN",
+  "loc": "高岡",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 738000,
+  "station": "琉球放送 那覇",
+  "station_en": "RBC Radio Naha",
+  "itu": "JPN",
+  "loc": "那覇",
+  "power_kw": "10",
   "time": "",
   "drm": false
  },
@@ -4536,6 +4996,16 @@
   "itu": "CHN",
   "loc": "广州市",
   "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 756000,
+  "station": "NHK AM 熊本",
+  "station_en": "NHK AM Kumamoto",
+  "itu": "JPN",
+  "loc": "熊本",
+  "power_kw": "10",
   "time": "",
   "drm": false
  },
@@ -5450,6 +5920,96 @@
   "drm": false
  },
  {
+  "freq_hz": 792000,
+  "station": "NHK AM 江差",
+  "station_en": "NHK AM Esashi",
+  "itu": "JPN",
+  "loc": "江差",
+  "power_kw": "0.5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 792000,
+  "station": "NHK AM 遠別",
+  "station_en": "NHK AM Enbetsu",
+  "itu": "JPN",
+  "loc": "遠別",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 792000,
+  "station": "NHK AM 岩泉",
+  "station_en": "NHK AM Iwaizumi",
+  "itu": "JPN",
+  "loc": "岩泉",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 792000,
+  "station": "NHK AM 高田",
+  "station_en": "NHK AM Takada",
+  "itu": "JPN",
+  "loc": "高田",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 792000,
+  "station": "NHK AM 高山",
+  "station_en": "NHK AM Takayama",
+  "itu": "JPN",
+  "loc": "高山",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 792000,
+  "station": "NHK AM 東城",
+  "station_en": "NHK AM Tojo",
+  "itu": "JPN",
+  "loc": "東城",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 792000,
+  "station": "NHK AM 今治",
+  "station_en": "NHK AM Imabari",
+  "itu": "JPN",
+  "loc": "今治",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 792000,
+  "station": "NHK AM 大洲",
+  "station_en": "NHK AM Ozu",
+  "itu": "JPN",
+  "loc": "大洲",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 792000,
+  "station": "NHK AM 名瀬",
+  "station_en": "NHK AM Naze",
+  "itu": "JPN",
+  "loc": "名瀬",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 800000,
   "station": "KINY",
   "station_en": "KINY",
@@ -5736,6 +6296,36 @@
   "itu": "CHN",
   "loc": "Yinchuan",
   "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 801000,
+  "station": "HBCラジオ 北見",
+  "station_en": "HBC Radio Kitami",
+  "itu": "JPN",
+  "loc": "北見",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 801000,
+  "station": "HBCラジオ 根室",
+  "station_en": "HBC Radio Nemuro",
+  "itu": "JPN",
+  "loc": "根室",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 801000,
+  "station": "HBCラジオ 遠軽",
+  "station_en": "HBC Radio Engaru",
+  "itu": "JPN",
+  "loc": "遠軽",
+  "power_kw": "0.1",
   "time": "",
   "drm": false
  },
@@ -6046,6 +6636,16 @@
   "itu": "KOR",
   "loc": "광주",
   "power_kw": "20",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 819000,
+  "station": "NHK AM 長野",
+  "station_en": "NHK AM Nagano",
+  "itu": "JPN",
+  "loc": "長野",
+  "power_kw": "5",
   "time": "",
   "drm": false
  },
@@ -6450,6 +7050,26 @@
   "drm": false
  },
  {
+  "freq_hz": 837000,
+  "station": "NHK AM 名寄",
+  "station_en": "NHK AM Nayoro",
+  "itu": "JPN",
+  "loc": "名寄",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 837000,
+  "station": "NHK AM 新潟",
+  "station_en": "NHK AM Niigata",
+  "itu": "JPN",
+  "loc": "新潟",
+  "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 840000,
   "station": "KMAX",
   "station_en": "KMAX",
@@ -6765,6 +7385,86 @@
   "station_en": "Xizang Guangbo Dianshitai Hanyu Guangbo",
   "itu": "CHN",
   "loc": "Damxung",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 846000,
+  "station": "NHK AM 弘前",
+  "station_en": "NHK AM Hirosaki",
+  "itu": "JPN",
+  "loc": "弘前",
+  "power_kw": "0.5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 846000,
+  "station": "NHK AM 野辺地",
+  "station_en": "NHK AM Noheji",
+  "itu": "JPN",
+  "loc": "野辺地",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 846000,
+  "station": "NHK AM 釜石",
+  "station_en": "NHK AM Kamaishi",
+  "itu": "JPN",
+  "loc": "釜石",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 846000,
+  "station": "NHK AM 郡山",
+  "station_en": "NHK AM Koriyama",
+  "itu": "JPN",
+  "loc": "郡山",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 846000,
+  "station": "NHK AM 郡上八幡",
+  "station_en": "NHK AM Gujo-Hachiman",
+  "itu": "JPN",
+  "loc": "郡上八幡",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 846000,
+  "station": "NHK AM 石見",
+  "station_en": "NHK AM Iwami",
+  "itu": "JPN",
+  "loc": "石見",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 846000,
+  "station": "NHK AM 宇和島",
+  "station_en": "NHK AM Uwajima",
+  "itu": "JPN",
+  "loc": "宇和島",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 846000,
+  "station": "NHK AM 人吉",
+  "station_en": "NHK AM Hitoyoshi",
+  "itu": "JPN",
+  "loc": "人吉",
   "power_kw": "1",
   "time": "",
   "drm": false
@@ -7086,6 +7786,56 @@
   "itu": "CHN",
   "loc": "Hefei",
   "power_kw": "50",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 864000,
+  "station": "HBCラジオ 旭川",
+  "station_en": "HBC Radio Asahikawa",
+  "itu": "JPN",
+  "loc": "旭川",
+  "power_kw": "3",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 864000,
+  "station": "HBCラジオ 室蘭",
+  "station_en": "HBC Radio Muroran",
+  "itu": "JPN",
+  "loc": "室蘭",
+  "power_kw": "3",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 864000,
+  "station": "HBCラジオ 遠別",
+  "station_en": "HBC Radio Enbetsu",
+  "itu": "JPN",
+  "loc": "遠別",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 864000,
+  "station": "信越放送 松本",
+  "station_en": "SBC Radio Matsumoto",
+  "itu": "JPN",
+  "loc": "松本",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 864000,
+  "station": "ラジオ沖縄 那覇",
+  "station_en": "Radio Okinawa Naha",
+  "itu": "JPN",
+  "loc": "那覇",
+  "power_kw": "10",
   "time": "",
   "drm": false
  },
@@ -7580,6 +8330,46 @@
   "drm": false
  },
  {
+  "freq_hz": 882000,
+  "station": "NHK AM 静岡",
+  "station_en": "NHK AM Shizuoka",
+  "itu": "JPN",
+  "loc": "静岡",
+  "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 882000,
+  "station": "STVラジオ 江差",
+  "station_en": "STV Radio Esashi",
+  "itu": "JPN",
+  "loc": "江差",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 882000,
+  "station": "STVラジオ 北檜山",
+  "station_en": "STV Radio Kitahiyama",
+  "itu": "JPN",
+  "loc": "北檜山",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 882000,
+  "station": "STVラジオ 釧路",
+  "station_en": "STV Radio Kushiro",
+  "itu": "JPN",
+  "loc": "釧路",
+  "power_kw": "3",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 890000,
   "station": "KBBI",
   "station_en": "KBBI",
@@ -7696,6 +8486,16 @@
   "itu": "CHN",
   "loc": "Yinchuan",
   "power_kw": "200",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 891000,
+  "station": "NHK AM 仙台",
+  "station_en": "NHK AM Sendai",
+  "itu": "JPN",
+  "loc": "仙台",
+  "power_kw": "20",
   "time": "",
   "drm": false
  },
@@ -8090,6 +8890,36 @@
   "drm": false
  },
  {
+  "freq_hz": 900000,
+  "station": "HBCラジオ 函館",
+  "station_en": "HBC Radio Hakodate",
+  "itu": "JPN",
+  "loc": "函館",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 900000,
+  "station": "山陰放送 米子",
+  "station_en": "BSS Radio Yonago",
+  "itu": "JPN",
+  "loc": "米子",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 900000,
+  "station": "高知放送 高知",
+  "station_en": "RKC Radio Kochi",
+  "itu": "JPN",
+  "loc": "高知",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 909000,
   "station": "Akashvani Gorakhpur",
   "station_en": "Akashvani Gorakhpur",
@@ -8176,6 +9006,26 @@
   "itu": "CHN",
   "loc": "Bole",
   "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 909000,
+  "station": "STVラジオ 網走",
+  "station_en": "STV Radio Abashiri",
+  "itu": "JPN",
+  "loc": "網走",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 909000,
+  "station": "STVラジオ 遠軽",
+  "station_en": "STV Radio Engaru",
+  "itu": "JPN",
+  "loc": "遠軽",
+  "power_kw": "",
   "time": "",
   "drm": false
  },
@@ -8286,6 +9136,46 @@
   "itu": "CHN",
   "loc": "Nanping",
   "power_kw": "3",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 918000,
+  "station": "山形放送 山形",
+  "station_en": "YBC Radio Yamagata",
+  "itu": "JPN",
+  "loc": "山形",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 918000,
+  "station": "山形放送 米沢",
+  "station_en": "YBC Radio Yonezawa",
+  "itu": "JPN",
+  "loc": "米沢",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 918000,
+  "station": "山形放送 鶴岡",
+  "station_en": "YBC Radio Tsuruoka",
+  "itu": "JPN",
+  "loc": "鶴岡",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 918000,
+  "station": "山形放送 新庄",
+  "station_en": "YBC Radio Shinjo",
+  "itu": "JPN",
+  "loc": "新庄",
+  "power_kw": "1",
   "time": "",
   "drm": false
  },
@@ -8590,6 +9480,46 @@
   "drm": false
  },
  {
+  "freq_hz": 927000,
+  "station": "NHK AM 稚内",
+  "station_en": "NHK AM Wakkanai",
+  "itu": "JPN",
+  "loc": "稚内",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 927000,
+  "station": "NHK AM 甲府",
+  "station_en": "NHK AM Kofu",
+  "itu": "JPN",
+  "loc": "甲府",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 927000,
+  "station": "NHK AM 福井",
+  "station_en": "NHK AM Fukui",
+  "itu": "JPN",
+  "loc": "福井",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 927000,
+  "station": "NHK AM 津山",
+  "station_en": "NHK AM Tsuyama",
+  "itu": "JPN",
+  "loc": "津山",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 930000,
   "station": "KNSA",
   "station_en": "KNSA",
@@ -8696,6 +9626,46 @@
   "itu": "CHN",
   "loc": "Nedong",
   "power_kw": "3",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 936000,
+  "station": "秋田放送 秋田",
+  "station_en": "ABS Radio Akita",
+  "itu": "JPN",
+  "loc": "秋田",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 936000,
+  "station": "宮崎放送 宮崎",
+  "station_en": "MRT Radio Miyazaki",
+  "itu": "JPN",
+  "loc": "宮崎",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 936000,
+  "station": "宮崎放送 延岡",
+  "station_en": "MRT Radio Nobeoka",
+  "itu": "JPN",
+  "loc": "延岡",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 936000,
+  "station": "宮崎放送 高千穂",
+  "station_en": "MRT Radio Takachiho",
+  "itu": "JPN",
+  "loc": "高千穂",
+  "power_kw": "1",
   "time": "",
   "drm": false
  },
@@ -8890,6 +9860,46 @@
   "drm": false
  },
  {
+  "freq_hz": 945000,
+  "station": "NHK AM 室蘭",
+  "station_en": "NHK AM Muroran",
+  "itu": "JPN",
+  "loc": "室蘭",
+  "power_kw": "3",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 945000,
+  "station": "NHK AM 彦根",
+  "station_en": "NHK AM Hikone",
+  "itu": "JPN",
+  "loc": "彦根",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 945000,
+  "station": "NHK AM 徳島",
+  "station_en": "NHK AM Tokushima",
+  "itu": "JPN",
+  "loc": "徳島",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 945000,
+  "station": "NHK AM 福江",
+  "station_en": "NHK AM Fukue",
+  "itu": "JPN",
+  "loc": "福江",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 950000,
   "station": "KJR",
   "station_en": "KJR",
@@ -9060,6 +10070,16 @@
   "drm": false
  },
  {
+  "freq_hz": 954000,
+  "station": "TBSラジオ 東京",
+  "station_en": "TBS Radio Tokyo",
+  "itu": "JPN",
+  "loc": "東京",
+  "power_kw": "100",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 960000,
   "station": "KABN",
   "station_en": "KABN",
@@ -9208,6 +10228,76 @@
   "power_kw": "50",
   "time": "",
   "drm": false
+ },
+ {
+  "freq_hz": 963000,
+  "station": "NHK AM 青森",
+  "station_en": "NHK AM Aomori",
+  "itu": "JPN",
+  "loc": "青森",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 963000,
+  "station": "NHK AM 米子",
+  "station_en": "NHK AM Yonago",
+  "itu": "JPN",
+  "loc": "米子",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 963000,
+  "station": "NHK AM 萩",
+  "station_en": "NHK AM Hagi",
+  "itu": "JPN",
+  "loc": "萩",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 963000,
+  "station": "NHK AM 松山",
+  "station_en": "NHK AM Matsuyama",
+  "itu": "JPN",
+  "loc": "松山",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 963000,
+  "station": "NHK AM 佐賀",
+  "station_en": "NHK AM Saga",
+  "itu": "JPN",
+  "loc": "佐賀",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 963000,
+  "station": "RIK Proto (CyBC Radio 1)",
+  "station_en": "RIK Proto (CyBC Radio 1)",
+  "itu": "CYP",
+  "loc": "Nicosia",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "drm": false,
+  "freq_hz": 963000,
+  "itu": "KWT",
+  "loc": "",
+  "power_kw": "",
+  "station": "Radio Kuwait Main Arabic Programme",
+  "station_en": "Radio Kuwait Main Arabic Programme",
+  "time": ""
  },
  {
   "freq_hz": 970000,
@@ -9430,6 +10520,56 @@
   "drm": false
  },
  {
+  "freq_hz": 981000,
+  "station": "NHK AM 志津川",
+  "station_en": "NHK AM Shizugawa",
+  "itu": "JPN",
+  "loc": "志津川",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 981000,
+  "station": "NHK AM 柏崎",
+  "station_en": "NHK AM Kashiwazaki",
+  "itu": "JPN",
+  "loc": "柏崎",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 981000,
+  "station": "NHK AM 木曾福島",
+  "station_en": "NHK AM Kisofukushima",
+  "itu": "JPN",
+  "loc": "木曾福島",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 981000,
+  "station": "NHK AM 佐世保",
+  "station_en": "NHK AM Sasebo",
+  "itu": "JPN",
+  "loc": "佐世保",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 981000,
+  "station": "NHK AM 中津",
+  "station_en": "NHK AM Nakatsu",
+  "itu": "JPN",
+  "loc": "中津",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 990000,
   "station": "Akashvani Jammu",
   "station_en": "Akashvani Jammu",
@@ -9560,6 +10700,16 @@
   "drm": false
  },
  {
+  "freq_hz": 990000,
+  "station": "NHK AM 高知",
+  "station_en": "NHK AM Kochi",
+  "itu": "JPN",
+  "loc": "高知",
+  "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 999000,
   "station": "Aihui RGD",
   "station_en": "Aihui RGD",
@@ -9686,6 +10836,66 @@
   "itu": "CHN",
   "loc": "辽宁省",
   "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 999000,
+  "station": "NHK AM 八戸",
+  "station_en": "NHK AM Hachinohe",
+  "itu": "JPN",
+  "loc": "八戸",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 999000,
+  "station": "NHK AM 糸魚川",
+  "station_en": "NHK AM Itoigawa",
+  "itu": "JPN",
+  "loc": "糸魚川",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 999000,
+  "station": "NHK AM 宮津",
+  "station_en": "NHK AM Miyazu",
+  "itu": "JPN",
+  "loc": "宮津",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 999000,
+  "station": "NHK AM 津和野",
+  "station_en": "NHK AM Tsuwano",
+  "itu": "JPN",
+  "loc": "津和野",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 999000,
+  "station": "NHK AM 福山",
+  "station_en": "NHK AM Fukuyama",
+  "itu": "JPN",
+  "loc": "尾道",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 999000,
+  "station": "NHK AM 中村",
+  "station_en": "NHK AM Nakamura",
+  "itu": "JPN",
+  "loc": "中村",
+  "power_kw": "1",
   "time": "",
   "drm": false
  },
@@ -10080,6 +11290,16 @@
   "drm": false
  },
  {
+  "freq_hz": 1008000,
+  "station": "ABCラジオ 大阪",
+  "station_en": "ABC Radio Osaka",
+  "itu": "JPN",
+  "loc": "大阪",
+  "power_kw": "50",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 1010000,
   "station": "KIHU",
   "station_en": "KIHU",
@@ -10456,6 +11676,286 @@
   "itu": "CHN",
   "loc": "Guyang",
   "power_kw": "200",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 中頓別",
+  "station_en": "NHK AM Nakatonbetsu",
+  "itu": "JPN",
+  "loc": "中頓別",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 遠軽",
+  "station_en": "NHK AM Engaru",
+  "itu": "JPN",
+  "loc": "遠軽",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 田子",
+  "station_en": "NHK AM Takko",
+  "itu": "JPN",
+  "loc": "田子",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 宮古",
+  "station_en": "NHK AM Miyako",
+  "itu": "JPN",
+  "loc": "宮古",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 本荘",
+  "station_en": "NHK AM Honjo",
+  "itu": "JPN",
+  "loc": "本荘",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 二ツ井",
+  "station_en": "NHK AM Futsui",
+  "itu": "JPN",
+  "loc": "二ツ井",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 米沢",
+  "station_en": "NHK AM Yonezawa",
+  "itu": "JPN",
+  "loc": "米沢",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 原町",
+  "station_en": "NHK AM Haramachi",
+  "itu": "JPN",
+  "loc": "原町",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 山中",
+  "station_en": "NHK AM Yamanaka",
+  "itu": "JPN",
+  "loc": "山中",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 敦賀",
+  "station_en": "NHK AM Tsuruga",
+  "itu": "JPN",
+  "loc": "敦賀",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 御殿場",
+  "station_en": "NHK AM Gotemba",
+  "itu": "JPN",
+  "loc": "御殿場",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 新城",
+  "station_en": "NHK AM Shinshiro",
+  "itu": "JPN",
+  "loc": "新城",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 福知山",
+  "station_en": "NHK AM Fukuchiyama",
+  "itu": "JPN",
+  "loc": "福知山",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM すさみ",
+  "station_en": "NHK AM Susami",
+  "itu": "JPN",
+  "loc": "すさみ",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 新宮",
+  "station_en": "NHK AM Shingu",
+  "itu": "JPN",
+  "loc": "新宮",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 倉吉",
+  "station_en": "NHK AM Kurayoshi",
+  "itu": "JPN",
+  "loc": "倉吉",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 若桜",
+  "station_en": "NHK AM Wakasa",
+  "itu": "JPN",
+  "loc": "若桜",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 浜田",
+  "station_en": "NHK AM Hamada",
+  "itu": "JPN",
+  "loc": "浜田",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 呉",
+  "station_en": "NHK AM Kure",
+  "itu": "JPN",
+  "loc": "呉",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 府中",
+  "station_en": "NHK AM Fuchu",
+  "itu": "JPN",
+  "loc": "府中",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 下関",
+  "station_en": "NHK AM Shimonoseki",
+  "itu": "JPN",
+  "loc": "下関",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 宿毛",
+  "station_en": "NHK AM Sukumo",
+  "itu": "JPN",
+  "loc": "宿毛",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 大豊",
+  "station_en": "NHK AM Otoyo",
+  "itu": "JPN",
+  "loc": "大豊",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 南阿蘇",
+  "station_en": "NHK AM Minamiaso",
+  "itu": "JPN",
+  "loc": "南阿蘇",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 日田",
+  "station_en": "NHK AM Hita",
+  "itu": "JPN",
+  "loc": "日田",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 小林",
+  "station_en": "NHK AM Kobayashi",
+  "itu": "JPN",
+  "loc": "小林",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 串間",
+  "station_en": "NHK AM Kushima",
+  "itu": "JPN",
+  "loc": "串間",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1026000,
+  "station": "NHK AM 阿久根",
+  "station_en": "NHK AM Akune",
+  "itu": "JPN",
+  "loc": "阿久根",
+  "power_kw": "0.1",
   "time": "",
   "drm": false
  },
@@ -11060,6 +12560,16 @@
   "drm": false
  },
  {
+  "freq_hz": 1053000,
+  "station": "CBCラジオ 名古屋",
+  "station_en": "CBC Radio Nagoya",
+  "itu": "JPN",
+  "loc": "名古屋",
+  "power_kw": "50",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 1060000,
   "station": "KIPA",
   "station_en": "KIPA",
@@ -11216,6 +12726,26 @@
   "itu": "TWN",
   "loc": "宜蘭市",
   "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1062000,
+  "station": "STVラジオ 根室",
+  "station_en": "STV Radio Nemuro",
+  "itu": "JPN",
+  "loc": "根室",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1062000,
+  "station": "RKBラジオ 大牟田",
+  "station_en": "RKB Radio Omuta",
+  "itu": "JPN",
+  "loc": "大牟田",
+  "power_kw": "0.1",
   "time": "",
   "drm": false
  },
@@ -11416,6 +12946,26 @@
   "itu": "CHN",
   "loc": "浙江省",
   "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1071000,
+  "station": "NHK AM 広島",
+  "station_en": "NHK AM Hiroshima",
+  "itu": "JPN",
+  "loc": "広島",
+  "power_kw": "20",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1071000,
+  "station": "STVラジオ 帯広",
+  "station_en": "STV Radio Obihiro",
+  "itu": "JPN",
+  "loc": "帯広",
+  "power_kw": "5",
   "time": "",
   "drm": false
  },
@@ -11950,6 +13500,66 @@
   "drm": false
  },
  {
+  "freq_hz": 1098000,
+  "station": "HBCラジオ 北檜山",
+  "station_en": "HBC Radio Kitahiyama",
+  "itu": "JPN",
+  "loc": "北檜山",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1098000,
+  "station": "ラジオ福島 郡山",
+  "station_en": "Radio Fukushima Koriyama",
+  "itu": "JPN",
+  "loc": "郡山",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1098000,
+  "station": "信越放送 長野",
+  "station_en": "SBC Radio Nagano",
+  "itu": "JPN",
+  "loc": "長野",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1098000,
+  "station": "信越放送 飯田",
+  "station_en": "SBC Radio Iida",
+  "itu": "JPN",
+  "loc": "飯田",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1098000,
+  "station": "長崎放送 佐世保",
+  "station_en": "NBC Radio Sasebo",
+  "itu": "JPN",
+  "loc": "佐世保",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1098000,
+  "station": "大分放送 大分",
+  "station_en": "OBS Radio Oita",
+  "itu": "JPN",
+  "loc": "大分",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 1100000,
   "station": "KFAX",
   "station_en": "KFAX",
@@ -12126,6 +13736,36 @@
   "itu": "CHN",
   "loc": "Wuzishan",
   "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1107000,
+  "station": "北陸放送 金沢",
+  "station_en": "MRO Radio Kanazawa",
+  "itu": "JPN",
+  "loc": "金沢",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1107000,
+  "station": "南日本放送 鹿児島",
+  "station_en": "MBC Radio Kagoshima",
+  "itu": "JPN",
+  "loc": "鹿児島",
+  "power_kw": "20",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1107000,
+  "station": "南日本放送 鹿屋",
+  "station_en": "MBC Radio Kanoya",
+  "itu": "JPN",
+  "loc": "鹿屋",
+  "power_kw": "1",
   "time": "",
   "drm": false
  },
@@ -12316,6 +13956,16 @@
   "itu": "TWN",
   "loc": "臺北",
   "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1116000,
+  "station": "新潟放送 新潟",
+  "station_en": "BSN Radio Niigata",
+  "itu": "JPN",
+  "loc": "新潟",
+  "power_kw": "5",
   "time": "",
   "drm": false
  },
@@ -12700,6 +14350,26 @@
   "drm": false
  },
  {
+  "freq_hz": 1134000,
+  "station": "文化放送 東京",
+  "station_en": "JOQR Tokyo",
+  "itu": "JPN",
+  "loc": "東京",
+  "power_kw": "100",
+  "time": "",
+  "drm": false
+ },
+ {
+  "drm": false,
+  "freq_hz": 1134000,
+  "itu": "KWT",
+  "loc": "",
+  "power_kw": "",
+  "station": "Radio Kuwait Main Arabic Programme & Sport Matches",
+  "station_en": "Radio Kuwait Main Arabic Programme & Sport Matches",
+  "time": ""
+ },
+ {
   "freq_hz": 1140000,
   "station": "KHTK",
   "station_en": "KHTK",
@@ -13070,6 +14740,16 @@
   "drm": false
  },
  {
+  "freq_hz": 1143000,
+  "station": "京都放送 京都",
+  "station_en": "KBS Kyoto Kyoto",
+  "itu": "JPN",
+  "loc": "京都",
+  "power_kw": "20",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 1150000,
   "station": "KEIB",
   "station_en": "KEIB",
@@ -13346,6 +15026,256 @@
   "itu": "CHN",
   "loc": "Wuxi",
   "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 今金",
+  "station_en": "NHK AM Imakane",
+  "itu": "JPN",
+  "loc": "今金",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 松前",
+  "station_en": "NHK AM Matsumae",
+  "itu": "JPN",
+  "loc": "松前",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 留萌",
+  "station_en": "NHK AM Rumoi",
+  "itu": "JPN",
+  "loc": "留萌",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 十和田",
+  "station_en": "NHK AM Towada",
+  "itu": "JPN",
+  "loc": "十和田",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 鳴子",
+  "station_en": "NHK AM Naruko",
+  "itu": "JPN",
+  "loc": "鳴子",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 気仙沼",
+  "station_en": "NHK AM Kesennuma",
+  "itu": "JPN",
+  "loc": "気仙沼",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 大館",
+  "station_en": "NHK AM Odate",
+  "itu": "JPN",
+  "loc": "大館",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 会津若松",
+  "station_en": "NHK AM Aizuwakamatsu",
+  "itu": "JPN",
+  "loc": "会津若松",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 双葉",
+  "station_en": "NHK AM Futaba",
+  "itu": "JPN",
+  "loc": "双葉",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 津南",
+  "station_en": "NHK AM Tsunan",
+  "itu": "JPN",
+  "loc": "津南",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 小浜",
+  "station_en": "NHK AM Obama",
+  "itu": "JPN",
+  "loc": "小浜",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 熱海",
+  "station_en": "NHK AM Atami",
+  "itu": "JPN",
+  "loc": "熱海",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 豊橋",
+  "station_en": "NHK AM Toyohashi",
+  "itu": "JPN",
+  "loc": "豊橋",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 中津川",
+  "station_en": "NHK AM Nakatsugawa",
+  "itu": "JPN",
+  "loc": "中津川",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 白鳥",
+  "station_en": "NHK AM Shirotori",
+  "itu": "JPN",
+  "loc": "白鳥",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 上野",
+  "station_en": "NHK AM Ueno",
+  "itu": "JPN",
+  "loc": "上野",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 尾鷲",
+  "station_en": "NHK AM Owase",
+  "itu": "JPN",
+  "loc": "尾鷲",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 豊岡",
+  "station_en": "NHK AM Toyooka",
+  "itu": "JPN",
+  "loc": "豊岡",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 田辺",
+  "station_en": "NHK AM Tanabe",
+  "itu": "JPN",
+  "loc": "田辺",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 庄原",
+  "station_en": "NHK AM Shobara",
+  "itu": "JPN",
+  "loc": "庄原",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 福山木之庄",
+  "station_en": "NHK AM Fukuyama-Kinoshō",
+  "itu": "JPN",
+  "loc": "福山木之庄",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 池田",
+  "station_en": "NHK AM Ikeda",
+  "itu": "JPN",
+  "loc": "池田",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 梼原",
+  "station_en": "NHK AM Yusuhara",
+  "itu": "JPN",
+  "loc": "梼原",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 佐伯",
+  "station_en": "NHK AM Saiki",
+  "itu": "JPN",
+  "loc": "佐伯",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1161000,
+  "station": "NHK AM 都城",
+  "station_en": "NHK AM Miyakonojo",
+  "itu": "JPN",
+  "loc": "都城",
+  "power_kw": "0.1",
   "time": "",
   "drm": false
  },
@@ -13760,6 +15690,16 @@
   "drm": false
  },
  {
+  "freq_hz": 1179000,
+  "station": "MBSラジオ 大阪",
+  "station_en": "MBS Radio Osaka",
+  "itu": "JPN",
+  "loc": "大阪",
+  "power_kw": "50",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 1180000,
   "station": "KGEO",
   "station_en": "KGEO",
@@ -13896,6 +15836,16 @@
   "itu": "KOR",
   "loc": "서울",
   "power_kw": "100",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1188000,
+  "station": "NHK AM 北見",
+  "station_en": "NHK AM Kitami",
+  "itu": "JPN",
+  "loc": "網走",
+  "power_kw": "10",
   "time": "",
   "drm": false
  },
@@ -14075,6 +16025,96 @@
   "station_en": "Yunnan RGD Yunnan Xinwen Guangbo",
   "itu": "CHN",
   "loc": "Pu'er Yongren",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1197000,
+  "station": "STVラジオ 旭川",
+  "station_en": "STV Radio Asahikawa",
+  "itu": "JPN",
+  "loc": "旭川",
+  "power_kw": "3",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1197000,
+  "station": "STVラジオ 名寄",
+  "station_en": "STV Radio Nayoro",
+  "itu": "JPN",
+  "loc": "名寄",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1197000,
+  "station": "STVラジオ 稚内",
+  "station_en": "STV Radio Wakkanai",
+  "itu": "JPN",
+  "loc": "稚内",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1197000,
+  "station": "STVラジオ 遠別",
+  "station_en": "STV Radio Enbetsu",
+  "itu": "JPN",
+  "loc": "遠別",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1197000,
+  "station": "STVラジオ 留萌",
+  "station_en": "STV Radio Rumoi",
+  "itu": "JPN",
+  "loc": "留萌",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1197000,
+  "station": "高知放送 中村",
+  "station_en": "RKC Radio Nakamura",
+  "itu": "JPN",
+  "loc": "中村",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1197000,
+  "station": "RKBラジオ 北九州",
+  "station_en": "RKB Radio Kitakyushu",
+  "itu": "JPN",
+  "loc": "北九州",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1197000,
+  "station": "熊本放送 熊本",
+  "station_en": "RKK Radio Kumamoto",
+  "itu": "JPN",
+  "loc": "熊本",
+  "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1197000,
+  "station": "熊本放送 水俣",
+  "station_en": "RKK Radio Minamata",
+  "itu": "JPN",
+  "loc": "水俣",
   "power_kw": "1",
   "time": "",
   "drm": false
@@ -14490,6 +16530,16 @@
   "drm": false
  },
  {
+  "freq_hz": 1215000,
+  "station": "京都放送 舞鶴",
+  "station_en": "KBS Kyoto Maizuru",
+  "itu": "JPN",
+  "loc": "舞鶴",
+  "power_kw": "2",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 1220000,
   "station": "WHKW",
   "station_en": "WHKW",
@@ -14566,6 +16616,36 @@
   "itu": "TWN",
   "loc": "高雄",
   "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1224000,
+  "station": "NHK AM 田野畑",
+  "station_en": "NHK AM Tanohata",
+  "itu": "JPN",
+  "loc": "田野畑",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1224000,
+  "station": "NHK AM 金沢",
+  "station_en": "NHK AM Kanazawa",
+  "itu": "JPN",
+  "loc": "金沢",
+  "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1224000,
+  "station": "NHK AM 世羅",
+  "station_en": "NHK AM Sera",
+  "itu": "JPN",
+  "loc": "世羅",
+  "power_kw": "0.1",
   "time": "",
   "drm": false
  },
@@ -14710,6 +16790,46 @@
   "drm": false
  },
  {
+  "freq_hz": 1233000,
+  "station": "NHK AM 新温泉",
+  "station_en": "NHK AM Shinonsen",
+  "itu": "JPN",
+  "loc": "新温泉",
+  "power_kw": "0.5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1233000,
+  "station": "和歌山放送 田辺白浜",
+  "station_en": "WBS Radio Tanabe-Shirahama",
+  "itu": "JPN",
+  "loc": "田辺白浜",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1233000,
+  "station": "和歌山放送 日置川すさみ",
+  "station_en": "WBS Radio Hikigawa-Susami",
+  "itu": "JPN",
+  "loc": "日置川すさみ",
+  "power_kw": "0.3",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1233000,
+  "station": "長崎放送 長崎",
+  "station_en": "NBC Radio Nagasaki",
+  "itu": "JPN",
+  "loc": "長崎",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 1240000,
   "station": "KWOE",
   "station_en": "KWOE",
@@ -14837,6 +16957,16 @@
   "loc": "Ji'an",
   "power_kw": "1",
   "time": "24時間",
+  "drm": false
+ },
+ {
+  "freq_hz": 1242000,
+  "station": "ニッポン放送 東京",
+  "station_en": "JOLF Tokyo",
+  "itu": "JPN",
+  "loc": "東京",
+  "power_kw": "100",
+  "time": "",
   "drm": false
  },
  {
@@ -15180,6 +17310,16 @@
   "drm": false
  },
  {
+  "freq_hz": 1260000,
+  "station": "東北放送 仙台",
+  "station_en": "TBC Radio Sendai",
+  "itu": "JPN",
+  "loc": "仙台",
+  "power_kw": "20",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 1269000,
   "station": "Akashvani Agartala",
   "station_en": "Akashvani Agartala",
@@ -15288,6 +17428,36 @@
   "power_kw": "",
   "time": "",
   "drm": false
+ },
+ {
+  "freq_hz": 1269000,
+  "station": "HBCラジオ 帯広",
+  "station_en": "HBC Radio Obihiro",
+  "itu": "JPN",
+  "loc": "帯広",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1269000,
+  "station": "HBCラジオ 江差",
+  "station_en": "HBC Radio Esashi",
+  "itu": "JPN",
+  "loc": "江差",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "drm": false,
+  "freq_hz": 1269000,
+  "itu": "KWT",
+  "loc": "",
+  "power_kw": "",
+  "station": "Radio Kuwait Arabic Music Programme",
+  "station_en": "Radio Kuwait Arabic Music Programme",
+  "time": ""
  },
  {
   "freq_hz": 1270000,
@@ -15456,6 +17626,16 @@
   "itu": "CHN",
   "loc": "Gongbo'gyamd",
   "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1278000,
+  "station": "RKBラジオ 福岡",
+  "station_en": "RKB Radio Fukuoka",
+  "itu": "JPN",
+  "loc": "福岡",
+  "power_kw": "50",
   "time": "",
   "drm": false
  },
@@ -15640,6 +17820,16 @@
   "drm": false
  },
  {
+  "freq_hz": 1287000,
+  "station": "HBCラジオ 札幌",
+  "station_en": "HBC Radio Sapporo",
+  "itu": "JPN",
+  "loc": "札幌",
+  "power_kw": "50",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 1290000,
   "station": "KOUU",
   "station_en": "KOUU",
@@ -15765,6 +17955,16 @@
   "station_en": "Benxi RGD zonghe guangbu",
   "itu": "CHN",
   "loc": "Benxi",
+  "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1296000,
+  "station": "NHK AM 松江",
+  "station_en": "NHK AM Matsue",
+  "itu": "JPN",
+  "loc": "松江",
   "power_kw": "10",
   "time": "",
   "drm": false
@@ -16020,6 +18220,16 @@
   "drm": false
  },
  {
+  "freq_hz": 1314000,
+  "station": "ラジオ大阪 大阪",
+  "station_en": "Radio Osaka Osaka",
+  "itu": "JPN",
+  "loc": "大阪",
+  "power_kw": "50",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 1320000,
   "station": "XEARZ",
   "station_en": "XEARZ",
@@ -16180,6 +18390,96 @@
   "drm": false
  },
  {
+  "freq_hz": 1323000,
+  "station": "NHK AM 山田",
+  "station_en": "NHK AM Yamada",
+  "itu": "JPN",
+  "loc": "山田",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1323000,
+  "station": "NHK AM 福島",
+  "station_en": "NHK AM Fukushima",
+  "itu": "JPN",
+  "loc": "福島",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1323000,
+  "station": "NHK AM 六日町",
+  "station_en": "NHK AM Muikamachi",
+  "itu": "JPN",
+  "loc": "六日町",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1323000,
+  "station": "NHK AM 智頭",
+  "station_en": "NHK AM Chizu",
+  "itu": "JPN",
+  "loc": "智頭",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1323000,
+  "station": "NHK AM 江津",
+  "station_en": "NHK AM Gotsu",
+  "itu": "JPN",
+  "loc": "江津",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1323000,
+  "station": "NHK AM 久世",
+  "station_en": "NHK AM Kuse",
+  "itu": "JPN",
+  "loc": "久世",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1323000,
+  "station": "NHK AM 野村",
+  "station_en": "NHK AM Nomura",
+  "itu": "JPN",
+  "loc": "野村",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1323000,
+  "station": "NHK AM 須崎",
+  "station_en": "NHK AM Susaki",
+  "itu": "JPN",
+  "loc": "須崎",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1323000,
+  "station": "NHK AM 竹田",
+  "station_en": "NHK AM Taketa",
+  "itu": "JPN",
+  "loc": "竹田",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 1330000,
   "station": "KXXJ",
   "station_en": "KXXJ",
@@ -16286,6 +18586,16 @@
   "itu": "CHN",
   "loc": "Minhou",
   "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1332000,
+  "station": "東海ラジオ 名古屋",
+  "station_en": "Tokai Radio Nagoya",
+  "itu": "JPN",
+  "loc": "名古屋",
+  "power_kw": "50",
   "time": "",
   "drm": false
  },
@@ -16410,6 +18720,226 @@
   "drm": false
  },
  {
+  "freq_hz": 1341000,
+  "station": "NHK AM 中標津",
+  "station_en": "NHK AM Nakashibetsu",
+  "itu": "JPN",
+  "loc": "中標津",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1341000,
+  "station": "NHK AM 浦河",
+  "station_en": "NHK AM Urakawa",
+  "itu": "JPN",
+  "loc": "浦河",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1341000,
+  "station": "NHK AM 久慈",
+  "station_en": "NHK AM Kuji",
+  "itu": "JPN",
+  "loc": "久慈",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1341000,
+  "station": "NHK AM 遠野",
+  "station_en": "NHK AM Tono",
+  "itu": "JPN",
+  "loc": "遠野",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1341000,
+  "station": "NHK AM 横手",
+  "station_en": "NHK AM Yokote",
+  "itu": "JPN",
+  "loc": "横手",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1341000,
+  "station": "NHK AM 花輪",
+  "station_en": "NHK AM Hanawa",
+  "itu": "JPN",
+  "loc": "花輪",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1341000,
+  "station": "NHK AM 新庄",
+  "station_en": "NHK AM Shinjo",
+  "itu": "JPN",
+  "loc": "新庄",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1341000,
+  "station": "NHK AM いわき",
+  "station_en": "NHK AM Iwaki",
+  "itu": "JPN",
+  "loc": "いわき",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1341000,
+  "station": "NHK AM 田島",
+  "station_en": "NHK AM Tajima",
+  "itu": "JPN",
+  "loc": "田島",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1341000,
+  "station": "NHK AM 十日町",
+  "station_en": "NHK AM Tokamachi",
+  "itu": "JPN",
+  "loc": "十日町",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1341000,
+  "station": "NHK AM 萩原",
+  "station_en": "NHK AM Hagiwara",
+  "itu": "JPN",
+  "loc": "萩原",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1341000,
+  "station": "NHK AM 神岡",
+  "station_en": "NHK AM Kamioka",
+  "itu": "JPN",
+  "loc": "神岡",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1341000,
+  "station": "NHK AM 益田",
+  "station_en": "NHK AM Masuda",
+  "itu": "JPN",
+  "loc": "益田",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1341000,
+  "station": "NHK AM 新見",
+  "station_en": "NHK AM Niimi",
+  "itu": "JPN",
+  "loc": "新見",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1341000,
+  "station": "NHK AM 城辺",
+  "station_en": "NHK AM Johen",
+  "itu": "JPN",
+  "loc": "城辺",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1341000,
+  "station": "NHK AM 窪川",
+  "station_en": "NHK AM Kubokawa",
+  "itu": "JPN",
+  "loc": "窪川",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1341000,
+  "station": "NHK AM 早明浦",
+  "station_en": "NHK AM Sameura",
+  "itu": "JPN",
+  "loc": "早明浦",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1341000,
+  "station": "NHK AM 水俣",
+  "station_en": "NHK AM Minamata",
+  "itu": "JPN",
+  "loc": "水俣",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1341000,
+  "station": "NHK AM 玖珠",
+  "station_en": "NHK AM Kusu",
+  "itu": "JPN",
+  "loc": "玖珠",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1341000,
+  "station": "NHK AM 日南",
+  "station_en": "NHK AM Nichinan",
+  "itu": "JPN",
+  "loc": "日南",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1341000,
+  "station": "NHK AM 瀬戸内",
+  "station_en": "NHK AM Setouchi",
+  "itu": "JPN",
+  "loc": "瀬戸内",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "drm": false,
+  "freq_hz": 1341000,
+  "itu": "KWT",
+  "loc": "",
+  "power_kw": "",
+  "station": "Radio Kuwait Second Arabic Programme",
+  "station_en": "Radio Kuwait Second Arabic Programme",
+  "time": ""
+ },
+ {
   "freq_hz": 1350000,
   "station": "Akashvani Kupwara",
   "station_en": "Akashvani Kupwara",
@@ -16496,6 +19026,16 @@
   "itu": "CHN",
   "loc": "",
   "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1350000,
+  "station": "中国放送 広島",
+  "station_en": "RCC Radio Hiroshima",
+  "itu": "JPN",
+  "loc": "広島",
+  "power_kw": "20",
   "time": "",
   "drm": false
  },
@@ -16626,6 +19166,126 @@
   "itu": "CHN",
   "loc": "Changting",
   "power_kw": "3",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1368000,
+  "station": "NHK AM 鶴岡",
+  "station_en": "NHK AM Tsuruoka",
+  "itu": "JPN",
+  "loc": "鶴岡",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1368000,
+  "station": "NHK AM 西会津",
+  "station_en": "NHK AM Nishiaizu",
+  "itu": "JPN",
+  "loc": "西会津",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1368000,
+  "station": "NHK AM 小出",
+  "station_en": "NHK AM Koide",
+  "itu": "JPN",
+  "loc": "小出",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1368000,
+  "station": "NHK AM 熊野",
+  "station_en": "NHK AM Kumano",
+  "itu": "JPN",
+  "loc": "熊野",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1368000,
+  "station": "NHK AM 鳥取",
+  "station_en": "NHK AM Tottori",
+  "itu": "JPN",
+  "loc": "鳥取",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1368000,
+  "station": "NHK AM 川本",
+  "station_en": "NHK AM Kawamoto",
+  "itu": "JPN",
+  "loc": "川本",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1368000,
+  "station": "NHK AM 須佐",
+  "station_en": "NHK AM Susa",
+  "itu": "JPN",
+  "loc": "須佐",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1368000,
+  "station": "NHK AM 高松",
+  "station_en": "NHK AM Takamatsu",
+  "itu": "JPN",
+  "loc": "高松",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1368000,
+  "station": "NHK AM 八幡浜",
+  "station_en": "NHK AM Yawatahama",
+  "itu": "JPN",
+  "loc": "八幡浜",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1368000,
+  "station": "NHK AM 大正",
+  "station_en": "NHK AM Taisho",
+  "itu": "JPN",
+  "loc": "大正",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1368000,
+  "station": "NHK AM 平良",
+  "station_en": "NHK AM Hirara",
+  "itu": "JPN",
+  "loc": "平良",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1368000,
+  "station": "HBCラジオ 稚内",
+  "station_en": "HBC Radio Wakkanai",
+  "itu": "JPN",
+  "loc": "稚内",
+  "power_kw": "1",
   "time": "",
   "drm": false
  },
@@ -16950,6 +19610,26 @@
   "drm": false
  },
  {
+  "freq_hz": 1395000,
+  "station": "ラジオ福島 会津若松",
+  "station_en": "Radio Fukushima Aizuwakamatsu",
+  "itu": "JPN",
+  "loc": "会津若松",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1395000,
+  "station": "ラジオ関西 豊岡",
+  "station_en": "Radio Kansai Toyooka",
+  "itu": "JPN",
+  "loc": "豊岡",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 1400000,
   "station": "XECSAO",
   "station_en": "XECSAO",
@@ -17040,6 +19720,36 @@
   "drm": false
  },
  {
+  "freq_hz": 1404000,
+  "station": "HBCラジオ 釧路",
+  "station_en": "HBC Radio Kushiro",
+  "itu": "JPN",
+  "loc": "釧路",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1404000,
+  "station": "静岡放送 静岡",
+  "station_en": "SBS Radio Shizuoka",
+  "itu": "JPN",
+  "loc": "静岡",
+  "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1404000,
+  "station": "静岡放送 浜松",
+  "station_en": "SBS Radio Hamamatsu",
+  "itu": "JPN",
+  "loc": "浜松",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 1410000,
   "station": "XEBS",
   "station_en": "XEBS",
@@ -17116,6 +19826,16 @@
   "itu": "CHN",
   "loc": "Tieling",
   "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1413000,
+  "station": "KBCラジオ 福岡",
+  "station_en": "KBC Radio Fukuoka",
+  "itu": "JPN",
+  "loc": "福岡",
+  "power_kw": "50",
   "time": "",
   "drm": false
  },
@@ -17270,6 +19990,16 @@
   "drm": false
  },
  {
+  "freq_hz": 1422000,
+  "station": "RFラジオ日本 横浜",
+  "station_en": "Radio Nippon Yokohama",
+  "itu": "JPN",
+  "loc": "横浜",
+  "power_kw": "50",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 1430000,
   "station": "KMRB",
   "station_en": "KMRB",
@@ -17360,6 +20090,76 @@
   "drm": false
  },
  {
+  "freq_hz": 1431000,
+  "station": "ラジオ福島 いわき",
+  "station_en": "Radio Fukushima Iwaki",
+  "itu": "JPN",
+  "loc": "いわき",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1431000,
+  "station": "岐阜放送 岐阜",
+  "station_en": "GBS Radio Gifu",
+  "itu": "JPN",
+  "loc": "岐阜",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1431000,
+  "station": "和歌山放送 和歌山",
+  "station_en": "WBS Radio Wakayama",
+  "itu": "JPN",
+  "loc": "和歌山",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1431000,
+  "station": "和歌山放送 串本",
+  "station_en": "WBS Radio Kushimoto",
+  "itu": "JPN",
+  "loc": "串本",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1431000,
+  "station": "山陰放送 鳥取",
+  "station_en": "BSS Radio Tottori",
+  "itu": "JPN",
+  "loc": "鳥取",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1431000,
+  "station": "山陰放送 出雲",
+  "station_en": "BSS Radio Izumo",
+  "itu": "JPN",
+  "loc": "出雲",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1431000,
+  "station": "長崎放送 福江",
+  "station_en": "NBC Radio Fukue",
+  "itu": "JPN",
+  "loc": "福江",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 1440000,
   "station": "Guangxi guangbo dianshitai, Zonghe guangbo, \"xinwen 910\"",
   "station_en": "Guangxi guangbo dianshitai, Zonghe guangbo, \"xinwen 910\"",
@@ -17406,6 +20206,36 @@
   "itu": "CHN",
   "loc": "Chifeng (Alukerqinqi)",
   "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1440000,
+  "station": "STVラジオ 札幌",
+  "station_en": "STV Radio Sapporo",
+  "itu": "JPN",
+  "loc": "札幌",
+  "power_kw": "50",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1440000,
+  "station": "STVラジオ 室蘭",
+  "station_en": "STV Radio Muroran",
+  "itu": "JPN",
+  "loc": "室蘭",
+  "power_kw": "3",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1440000,
+  "station": "STVラジオ 苫小牧",
+  "station_en": "STV Radio Tomakomai",
+  "itu": "JPN",
+  "loc": "苫小牧",
+  "power_kw": "1",
   "time": "",
   "drm": false
  },
@@ -17466,6 +20296,26 @@
   "itu": "CHN",
   "loc": "Dongshan",
   "power_kw": "3",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1449000,
+  "station": "HBCラジオ 網走",
+  "station_en": "HBC Radio Abashiri",
+  "itu": "JPN",
+  "loc": "網走",
+  "power_kw": "5",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1449000,
+  "station": "西日本放送 高松",
+  "station_en": "RNC Radio Takamatsu",
+  "itu": "JPN",
+  "loc": "高松",
+  "power_kw": "5",
   "time": "",
   "drm": false
  },
@@ -17557,6 +20407,26 @@
   "loc": "Xigaze",
   "power_kw": "1",
   "time": "1日18時間",
+  "drm": false
+ },
+ {
+  "freq_hz": 1458000,
+  "station": "ラジオ福島 福島",
+  "station_en": "Radio Fukushima Fukushima",
+  "itu": "JPN",
+  "loc": "福島",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1458000,
+  "station": "中国放送 庄原",
+  "station_en": "RCC Radio Shobara",
+  "itu": "JPN",
+  "loc": "庄原",
+  "power_kw": "1",
+  "time": "",
   "drm": false
  },
  {
@@ -18120,6 +20990,66 @@
   "drm": false
  },
  {
+  "freq_hz": 1485000,
+  "station": "STVラジオ 北見",
+  "station_en": "STV Radio Kitami",
+  "itu": "JPN",
+  "loc": "北見",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1485000,
+  "station": "RFラジオ日本 小田原",
+  "station_en": "Radio Nippon Odawara",
+  "itu": "JPN",
+  "loc": "小田原",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1485000,
+  "station": "京都放送 福知山",
+  "station_en": "KBS Kyoto Fukuchiyama",
+  "itu": "JPN",
+  "loc": "福知山",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1485000,
+  "station": "和歌山放送 橋本",
+  "station_en": "WBS Radio Hashimoto",
+  "itu": "JPN",
+  "loc": "橋本",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1485000,
+  "station": "和歌山放送 高野山",
+  "station_en": "WBS Radio Koyasan",
+  "itu": "JPN",
+  "loc": "高野山",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1485000,
+  "station": "KBCラジオ 大牟田",
+  "station_en": "KBC Radio Omuta",
+  "itu": "JPN",
+  "loc": "大牟田",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 1490000,
   "station": "XECJC",
   "station_en": "XECJC",
@@ -18185,6 +21115,86 @@
   "station_en": "Xinjiang RGD",
   "itu": "CHN",
   "loc": "Hasake",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1494000,
+  "station": "HBCラジオ 名寄",
+  "station_en": "HBC Radio Nayoro",
+  "itu": "JPN",
+  "loc": "名寄",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1494000,
+  "station": "山陽放送 岡山",
+  "station_en": "RSK Radio Okayama",
+  "itu": "JPN",
+  "loc": "岡山",
+  "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1494000,
+  "station": "山陽放送 津山",
+  "station_en": "RSK Radio Tsuyama",
+  "itu": "JPN",
+  "loc": "津山",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1494000,
+  "station": "山陽放送 笠岡",
+  "station_en": "RSK Radio Kasaoka",
+  "itu": "JPN",
+  "loc": "笠岡",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1494000,
+  "station": "山陽放送 高梁",
+  "station_en": "RSK Radio Takahashi",
+  "itu": "JPN",
+  "loc": "高梁",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1494000,
+  "station": "山陽放送 新見",
+  "station_en": "RSK Radio Niimi",
+  "itu": "JPN",
+  "loc": "新見",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1494000,
+  "station": "山陽放送 備前",
+  "station_en": "RSK Radio Bizen",
+  "itu": "JPN",
+  "loc": "備前",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1494000,
+  "station": "山陽放送 落合",
+  "station_en": "RSK Radio Ochiai",
+  "itu": "JPN",
+  "loc": "落合",
   "power_kw": "1",
   "time": "",
   "drm": false
@@ -18297,6 +21307,46 @@
   "loc": "Boertala",
   "power_kw": "10",
   "time": "1日18時間",
+  "drm": false
+ },
+ {
+  "freq_hz": 1503000,
+  "station": "NHK AM 秋田",
+  "station_en": "NHK AM Akita",
+  "itu": "JPN",
+  "loc": "秋田",
+  "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1503000,
+  "station": "NHK AM 山城",
+  "station_en": "NHK AM Yamashiro",
+  "itu": "JPN",
+  "loc": "山城",
+  "power_kw": "0.05",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1503000,
+  "station": "NHK AM 阿蘇",
+  "station_en": "NHK AM Aso",
+  "itu": "JPN",
+  "loc": "阿蘇",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1503000,
+  "station": "NHK AM 大口",
+  "station_en": "NHK AM Okuchi",
+  "itu": "JPN",
+  "loc": "大口",
+  "power_kw": "0.1",
+  "time": "",
   "drm": false
  },
  {
@@ -18690,6 +21740,26 @@
   "drm": false
  },
  {
+  "freq_hz": 1530000,
+  "station": "中国放送 三原",
+  "station_en": "RCC Radio Mihara",
+  "itu": "JPN",
+  "loc": "三原",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1530000,
+  "station": "中国放送 福山",
+  "station_en": "RCC Radio Fukuyama",
+  "itu": "JPN",
+  "loc": "福山",
+  "power_kw": "1",
+  "time": "",
+  "drm": false
+ },
+ {
   "freq_hz": 1539000,
   "station": "Radio Corporation of the Philippines, Radyo Asenso",
   "station_en": "Radio Corporation of the Philippines, Radyo Asenso",
@@ -18946,6 +22016,36 @@
   "itu": "TWN",
   "loc": "",
   "power_kw": "300d",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1557000,
+  "station": "HBCラジオ 留萌",
+  "station_en": "HBC Radio Rumoi",
+  "itu": "JPN",
+  "loc": "留萌",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1557000,
+  "station": "和歌山放送 御坊",
+  "station_en": "WBS Radio Gobo",
+  "itu": "JPN",
+  "loc": "御坊",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1557000,
+  "station": "和歌山放送 新宮",
+  "station_en": "WBS Radio Shingu",
+  "itu": "JPN",
+  "loc": "新宮",
+  "power_kw": "0.1",
   "time": "",
   "drm": false
  },
@@ -19326,6 +22426,246 @@
   "itu": "CHN",
   "loc": "Shuangyashan",
   "power_kw": "10",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 広尾",
+  "station_en": "NHK AM Hiroo",
+  "itu": "JPN",
+  "loc": "広尾",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 根室",
+  "station_en": "NHK AM Nemuro",
+  "itu": "JPN",
+  "loc": "根室",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 新北見",
+  "station_en": "NHK AM Shin-Kitami",
+  "itu": "JPN",
+  "loc": "新北見",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 深浦",
+  "station_en": "NHK AM Fukaura",
+  "itu": "JPN",
+  "loc": "深浦",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 湯沢",
+  "station_en": "NHK AM Yuzawa",
+  "itu": "JPN",
+  "loc": "湯沢",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 小坂",
+  "station_en": "NHK AM Kosaka",
+  "itu": "JPN",
+  "loc": "小坂",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 温海",
+  "station_en": "NHK AM Atsumi",
+  "itu": "JPN",
+  "loc": "温海",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 小国",
+  "station_en": "NHK AM Oguni",
+  "itu": "JPN",
+  "loc": "小国",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 只見",
+  "station_en": "NHK AM Tadami",
+  "itu": "JPN",
+  "loc": "只見",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 富士吉田",
+  "station_en": "NHK AM Fujiyoshida",
+  "itu": "JPN",
+  "loc": "富士吉田",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 輪島",
+  "station_en": "NHK AM Wajima",
+  "itu": "JPN",
+  "loc": "輪島",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 勝山",
+  "station_en": "NHK AM Katsuyama",
+  "itu": "JPN",
+  "loc": "勝山",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 三方",
+  "station_en": "NHK AM Mihama",
+  "itu": "JPN",
+  "loc": "三方",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 水窪",
+  "station_en": "NHK AM Misakubo",
+  "itu": "JPN",
+  "loc": "水窪",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 香住",
+  "station_en": "NHK AM Kasumi",
+  "itu": "JPN",
+  "loc": "香住",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 日野",
+  "station_en": "NHK AM Hino",
+  "itu": "JPN",
+  "loc": "日野",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 匹見",
+  "station_en": "NHK AM Hikimi",
+  "itu": "JPN",
+  "loc": "匹見",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 北房",
+  "station_en": "NHK AM Hokubo",
+  "itu": "JPN",
+  "loc": "北房",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 三次",
+  "station_en": "NHK AM Miyoshi",
+  "itu": "JPN",
+  "loc": "三次",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 牟岐",
+  "station_en": "NHK AM Mugi",
+  "itu": "JPN",
+  "loc": "牟岐",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 宇和",
+  "station_en": "NHK AM Uwa",
+  "itu": "JPN",
+  "loc": "宇和",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 土佐清水",
+  "station_en": "NHK AM Tosashimizu",
+  "itu": "JPN",
+  "loc": "土佐清水",
+  "power_kw": "",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 唐津",
+  "station_en": "NHK AM Karatsu",
+  "itu": "JPN",
+  "loc": "唐津",
+  "power_kw": "0.1",
+  "time": "",
+  "drm": false
+ },
+ {
+  "freq_hz": 1584000,
+  "station": "NHK AM 高千穂",
+  "station_en": "NHK AM Takachiho",
+  "itu": "JPN",
+  "loc": "高千穂",
+  "power_kw": "0.1",
   "time": "",
   "drm": false
  },
