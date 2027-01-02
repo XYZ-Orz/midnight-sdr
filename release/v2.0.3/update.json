@@ -1,0 +1,10 @@
+{
+  "from_version": "0.6.70",
+  "mandatory": false,
+  "notes": "IQ recordings are protected while tuning (in-band moves never disturb a recording; leaving the band stops and saves it first); quicker startup; rollback keeps two versions; NOW ON Lists rebuild fix.",
+  "sha256": "7825beb33c9bc8faf439b119ab4465be004491a4ebe664ef45cd9852e3a5bb31",
+  "size": 3875456,
+  "url": "https://github.com/XYZ-Orz/midnight-sdr/releases/latest/download/MidnightSDR_update_v203_from_v0670.zip",
+  "version": "2.0.3",
+  "zip": "MidnightSDR_update_v203_from_v0670.zip"
+}

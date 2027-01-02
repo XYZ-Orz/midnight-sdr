@@ -1,0 +1,12 @@
+Midnight SDR v2.0.3
+
+Recording protection and startup improvements.
+
+(1) IQ band recordings are now protected while you tune. Moving within the recorded band never moves the receiver, so the recording continues untouched. If you tune outside the recorded band, the recording is stopped and saved first, and only then does the receiver move - a recording can no longer be silently shifted and ruined.
+(2) Startup is a little quicker: the window colours are applied in one pass, and the calendar and the NOW ON Lists are prepared when first opened instead of at launch.
+(3) "Restore previous version" now keeps two generations, so you can go back two versions.
+(4) Fixed the NOW ON Lists rebuild, which could collapse several broadcast times of the same station into a single entry.
+
+If you are new to Midnight SDR, please install the full version (v2.0.0) first. It is on Google Drive, and this link starts the download directly:
+https://drive.google.com/uc?export=download&id=1tjU2uuR2iLaokcwJBeCxKnA8dm-CzBts
+After installing it, use "Check for updates" in the app to move to this version.
