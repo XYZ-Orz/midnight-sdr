@@ -1,9 +1,9 @@
 {
   "from_version": "0.6.70",
   "mandatory": false,
-  "notes": "DRM: Chinese data broadcasts (pictures and files, e.g. CGTN Radio) are now shown; MOT slideshow assembly fixed; Dream Wave event adds 11935 kHz.",
-  "sha256": "0981f87dbc7db877f1281e5bd3742276df1f2762f4979bdb04a50a0297bf2609",
-  "size": 3872432,
+  "notes": "DRM: Chinese data broadcasts (pictures and files, e.g. CGTN Radio) are now shown - an original implementation developed for Midnight SDR; MOT slideshow assembly fixed.",
+  "sha256": "6144894a2c2df6f1fb363dc0df005c6e59c52f3df337e508fd182eab95258d0a",
+  "size": 3872449,
   "url": "https://github.com/XYZ-Orz/midnight-sdr/releases/latest/download/MidnightSDR_update_v202_from_v0670.zip",
   "version": "2.0.2",
   "zip": "MidnightSDR_update_v202_from_v0670.zip"
