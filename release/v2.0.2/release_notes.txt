@@ -1,0 +1,11 @@
+Midnight SDR v2.0.2
+
+A DRM-focused update.
+
+(1) Chinese DRM data broadcasts (GY/T 423-2025) are now supported. Pictures and files sent alongside the audio - for example on CGTN Radio (the former CRI English service) - are extracted and shown in the DRM information area. Received files also appear under the data services details as "Data broadcast".
+(2) Fixed the assembly of MOT slideshow pictures that arrive in several parts; they could be corrupted at the joins.
+(3) The "Dream Wave" DRM event now also includes 11935 kHz (59 frequencies in total).
+
+If you are new to Midnight SDR, please install the full version (v2.0.0) first. It is on Google Drive, and this link starts the download directly:
+https://drive.google.com/uc?export=download&id=1tjU2uuR2iLaokcwJBeCxKnA8dm-CzBts
+After installing it, use "Check for updates" in the app to move to this version.
