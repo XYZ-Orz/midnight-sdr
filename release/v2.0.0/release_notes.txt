@@ -1,0 +1,14 @@
+Midnight SDR v2.0.0
+
+(1) Core updated to 0.3.48. Fixed interference splatter from a strong neighbouring station when receiving at the 1475k sample rate (confirmed around 8300 kHz).
+(2) Audio latency reduced: the sound buffer is half the previous size, and when the receiver itself retunes, the old frequency's sound is no longer played out - the new frequency is heard right away.
+(3) The detail window's trace is now finer: zooming in shows more detail than before, especially at the 1475k sample rate.
+(4) While a decoder is selected, all noise processing (NB, NBN, NR, the gates, AUTO NR and more) now stays suspended the whole time, not only while decoding. This stops the crackling and popping noises while waiting on FT8 and the other decoders. The Noise Control panel shows a banner while processing is suspended (the buttons keep showing your own settings).
+(5) Signal ID improved: 13 kinds of signals can now be proposed, a new tab compares the waterfall with sample images, and HFDL is matched against the built-in frequency list - when both the waveform and the frequency agree, the ground station name is shown with high confidence.
+(6) New spectrum appearance settings in the left settings panel: fill under the line, a downward gradient, line colour and line width.
+(7) New "Today's DX" morning card: the day's propagation information, the WEFAX schedule, weather-satellite passes and your event progress in one place. It appears at the first start of the day and can be opened any time from the button at the top.
+(8) Many small fixes and stability improvements.
+(9) Free optional add-on: the LRPT pack (SatDump 1.2.2 and the LRPT test samples, about 82 MB) is a separate download: https://drive.google.com/uc?export=download&id=1X2AqVFZwx40Mn7YkeTGFMlbtVCXQeTdM - unzip it into your MidnightSDR folder, so that the "tools" and "samples" folders sit next to "app", and the LRPT image window becomes available. You do not need the pack for the other features. (The file is large, so Google Drive may show a page saying it cannot scan the file for viruses; choose "Download anyway".)
+(10) Optional add-on: DeepFilterNet3, a stronger AI noise reduction for voice, is available as a separate download. It is a bit heavy and works best on very noisy voice signals; for normal broadcasts the built-in RNNoise may sound more natural. Download: https://drive.google.com/uc?export=download&id=1AUwmyHCvu1jbIFi2bcvSuCLyzqXJAe00 - unzip it and put gnu-deepfilter.dll in the "app" folder inside MidnightSDR (the same folder as sdr_core.dll), and the DeepFilterNet3 button in the Noise Control panel becomes available.
+New to Midnight SDR? The full version (v2.0.0) is on Google Drive: https://drive.google.com/uc?export=download&id=1tjU2uuR2iLaokcwJBeCxKnA8dm-CzBts - install it first, then apply this update.
+This file is an update-only package.
