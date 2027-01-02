@@ -1,5 +1,9 @@
 Midnight SDR v2.0.2
 
+** A newer version (v2.0.3) is available: https://github.com/XYZ-Orz/midnight-sdr/releases/latest **
+
+If you already have v2.0.2 installed, you do not need to download anything from this page: the update check inside the program already offers v2.0.3.
+
 A DRM-focused update.
 
 (1) Chinese DRM data broadcasts (GY/T 423-2025) are now supported. Pictures and files sent alongside the audio - for example on CGTN Radio (the former CRI English service) - are extracted and shown in the DRM information area. Received files also appear under the data services details as "Data broadcast". This extraction is an original implementation developed in-house for Midnight SDR.
