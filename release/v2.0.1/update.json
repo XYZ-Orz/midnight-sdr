@@ -1,0 +1,10 @@
+{
+ "from": "0.6.70",
+ "mandatory": false,
+ "notes": "(1) Fixed a problem that could leave the receiver impossible to open. If starting reception failed partway, the receiver stayed held, and every later press of START only showed \"Could not open the receiver\". A failed start now closes the receiver properly, so you can simply try again.\n(2) New \"Slim down\" button at the top: it lists the large optional items (such as the LRPT test samples, SatDump, the VIGIL bonus tools and DeepFilterNet3) and your recording files by category, each with its size, and deletes only the ones you tick. The program itself, your settings and your event records are never listed.\nNew to Midnight SDR? The full version (v2.0.0) is on Google Drive: https://drive.google.com/uc?export=download&id=1tjU2uuR2iLaokcwJBeCxKnA8dm-CzBts - install it first, then apply this update.\nThis file is an update-only package.\n",
+ "sha256": "dfb8cad4e75fe7e99f2018c97ce3e40f6a24bcff1abaab149f170148edb273cc",
+ "size": 3870327,
+ "url": "https://github.com/XYZ-Orz/midnight-sdr/releases/latest/download/MidnightSDR_update_v201_from_v0670.zip",
+ "version": "2.0.1",
+ "zip": "MidnightSDR_update_v201_from_v0670.zip"
+}
